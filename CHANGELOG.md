@@ -7,6 +7,25 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.1.0 (2026-11-30)
+
+- **NEB several times faster:** against 1.0.2, an RTX 5070 Ti mines about 2.5x more on Kepler
+  blocks and more than 10x more on TESS blocks; RTX 30 cards about 5x on Kepler and 20x on TESS,
+  with gains on Turing and RTX 40 too. TESS blocks use the card's free memory to go faster, so a
+  card with more memory gains more. The miner picks the fastest way for each block by itself.
+- **NEB on AriaPool:** the miner reaches full speed on a new pool connection within seconds.
+- **Pearl beside Keryx (Linux and HiveOS):** with `-dual-miner PATH` the miner runs Fl4shMiner (1.6.4 or
+  newer) on every card beside Keryx, starts and stops it with the rig, pauses it while a card
+  answers an AI request, and shows Pearl's hashrate and shares as the second coin on the screen,
+  in `/stats` and in the web panel, whose Control tab takes the program's path. Measured on two
+  RTX 5070 Ti: Keryx kept about 95-96% of its hashrate and Pearl added about 36 TH/s per card for
+  about 18 W more. Keep the core clock offset at 0 on every card while it runs (a memory clock
+  change under a core offset can halt a card until a reboot). On HiveOS, with Fl4shMiner installed
+  on the rig, put `-dual-miner /hive/miners/custom/fl4shminer/fl4shminer -dual-pool POOL
+  -dual-user YOUR_PEARL_ADDRESS.%WORKER_NAME%` in Extra config arguments. Not yet on Windows.
+- **Proxima dual:** a card whose split fails keeps mining Keryx alone instead of restarting the
+  miner, and `log.txt` says why each card mines one or two coins.
+
 ## 1.0.2 (2026-11-21)
 
 - **Dual mining on every supported card:** with `-dual`, every card whose driver can share it is

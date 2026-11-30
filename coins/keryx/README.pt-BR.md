@@ -45,7 +45,7 @@ Instale o pacote pelo guia da sua plataforma e use estes valores.
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.0.2/fckhash-1.0.2.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.1.0/fckhash-1.1.0.tar.gz` |
 | Hash algorithm | `keryxhash` |
 | Wallet and worker template | Pool: `%WAL%.%WORKER_NAME%`. Solo: `%WAL%` |
 | Pool URL | Pool: `stratum+tcp://krx.suprnova.cc:4404`, ou `stratum+ssl://krx.cryo-pool.com:5555`. Solo: `grpc://IP:PORTA` do seu node |
@@ -120,6 +120,45 @@ nome do rig nas duas pools: na InnovLab dê só o seu endereço Proxima, na Aria
   driver. Duas moedas consomem mais energia e esquentam mais que o Keryx sozinho.
 - **Quanto o Keryx mantém:** `-dual-keep 95` dá mais da placa à Proxima por até 5% da hashrate do
   Keryx. Opções: [opções do miner](../../docs/pt-BR/options.md#duas-moedas-nas-mesmas-placas).
+
+## Pearl nas mesmas placas (Fl4shMiner)
+
+No Linux e no HiveOS, um rig pode minerar Pearl (PRL) junto com o Keryx em todas as placas ao mesmo tempo: o
+FCKHash roda o [Fl4shMiner](https://github.com/Fl4sh9174/Fl4shMiner/releases) (1.6.4 ou mais
+novo) para a parte da Pearl, liga e desliga junto com o miner e mostra a hashrate e os shares dele
+como a segunda moeda. Baixe e descompacte o Fl4shMiner e some estas flags às configurações do Keryx:
+
+| Flag | Valor |
+| --- | --- |
+| `-dual-miner` | O caminho completo do programa `fl4shminer`, ex.: `/home/usuario/fl4shminer/fl4shminer` |
+| `-dual` | `pearl` (o padrão com `-dual-miner`) |
+| `-dual-pool` | A sua pool de Pearl, ex.: `stratum+tcp://pool.peryn.ai:3333` (Peryn) |
+| `-dual-user` | O seu endereço Pearl, mais `.WORKER` se a pool aceitar |
+| `-dual-password` | A senha da pool, ex.: `x` (a Peryn também aceita opções como `x,minpay=5`) |
+
+No HiveOS, instale o Fl4shMiner no rig uma vez (uma flight sheet com a Installation URL dele o
+coloca em `/hive/miners/custom/fl4shminer`), depois volte à flight sheet do FCKHash e coloque as
+flags em **Extra config arguments**:
+
+```
+-dual-miner /hive/miners/custom/fl4shminer/fl4shminer -dual-pool stratum+tcp://pool.peryn.ai:3333 -dual-user SEU_ENDERECO_PEARL.%WORKER_NAME% -dual-password x
+```
+
+A [aba Controle do Painel Web](../../docs/pt-BR/panel.md) tem as mesmas configurações: escolha
+`pearl` como segunda moeda e informe o caminho do programa.
+
+- **Offset de core 0 em todas as placas.** O Fl4shMiner muda o clock de memória por conta própria;
+  uma mudança de clock de memória numa placa com offset de core pode travar a placa até um reboot.
+  Use clock de core travado (`-lock-cclock`) sem offset `-cclock` em todas as placas do rig.
+  Testado com o miner iniciado como root, como para o overclock.
+- **O que rende:** numa RTX 5070 Ti, o Keryx mantém cerca de 95-96% da hashrate e a Pearl soma
+  cerca de 36 TH/s, com uns 18 W a mais por placa. Se compensa depende do preço das duas moedas;
+  o Fl4shMiner cobra a própria taxa na Pearl.
+- **Pedidos de IA:** a Pearl pausa no rig inteiro enquanto qualquer placa responde um e volta logo
+  em seguida.
+- **Ainda não:** Windows. O `-auto-oc` deixa as placas como estão enquanto a Pearl minera
+  junto com o Keryx.
+- **O log dela:** `data/pearl/partner.log`.
 
 ## Pedidos de IA
 

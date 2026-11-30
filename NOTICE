@@ -13,6 +13,15 @@ or beside it)
   Subject to the NVIDIA Software License Agreement for the CUDA Toolkit:
   https://docs.nvidia.com/cuda/eula/index.html
 
+NEB reference kernel (algos/neb/decoy/, embedded in release builds, not launched)
+  Copyright the NEB authors
+  License: Apache-2.0
+  https://github.com/SilasEigen/neb
+  pow/gpu/nebhash2_cuda.cu blob bead352db75ce3fbe1b6347e43c6f722c90ce54d
+  pow/gpu/nebhash2_cuda.h blob c9d9b463a2df6f8009cacc02c68fec175e86c177
+  pow/ref/nebhash2.h blob d859fa208845bc7889be2abd35b3748d2ee0b718
+  pow/ref/shares.h blob 99a6757c9c37deef17f93a9f655ae31ad561cef3
+
 Rust crates linked into the fckhash executable
   The executable statically includes third-party crates. Unless a crate says
   otherwise, those crates are MIT OR Apache-2.0. Exceptions in this build

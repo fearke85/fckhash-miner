@@ -107,7 +107,8 @@ hub:
 
 - **Mining & Dual mining:** switch coins, pick a known pool preset with one click, edit wallet,
   worker and password, pick which GPUs mine, add or remove coin options from a validated list, and
-  configure dual mining (`keryxhash` + `proxima`). Each coin remembers the pool and wallet you
+  configure dual mining (`keryxhash` + `proxima`, or on Linux and HiveOS `keryxhash` + `pearl` with the
+  path to Fl4shMiner). Each coin remembers the pool and wallet you
   typed for it when switching back and forth.
 - **One Overclock panel with three modes:**
   - **Auto · Eco:** finds the best hashrate per watt on every card (70 °C core limit, memory

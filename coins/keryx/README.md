@@ -45,7 +45,7 @@ Install the package with your platform's guide, then use these values.
 | Field | Value |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.0.2/fckhash-1.0.2.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.1.0/fckhash-1.1.0.tar.gz` |
 | Hash algorithm | `keryxhash` |
 | Wallet and worker template | Pool: `%WAL%.%WORKER_NAME%`. Solo: `%WAL%` |
 | Pool URL | Pool: `stratum+tcp://krx.suprnova.cc:4404`, or `stratum+ssl://krx.cryo-pool.com:5555`. Solo: `grpc://IP:PORT` of your node |
@@ -119,6 +119,43 @@ give only `ACCOUNT` on Suprnova. Standalone Proxima guide: [coins/proxima](../pr
   coins draw more power and heat than Keryx alone.
 - **How much Keryx keeps:** `-dual-keep 95` gives Proxima more of the card for up to 5% of
   Keryx's hashrate. Options: [miner options](../../docs/en/options.md#two-coins-on-the-same-cards).
+
+## Pearl on the same cards (Fl4shMiner)
+
+On Linux and HiveOS, a rig can mine Pearl (PRL) beside Keryx on every card at once: FCKHash runs
+[Fl4shMiner](https://github.com/Fl4sh9174/Fl4shMiner/releases) (1.6.4 or newer) for the Pearl
+side, starts and stops it with the miner, and shows its hashrate and shares as the second coin.
+Download and unpack Fl4shMiner, then add these flags to the Keryx settings:
+
+| Flag | Value |
+| --- | --- |
+| `-dual-miner` | The full path to the `fl4shminer` program, e.g. `/home/user/fl4shminer/fl4shminer` |
+| `-dual` | `pearl` (the default with `-dual-miner`) |
+| `-dual-pool` | Your Pearl pool, e.g. `stratum+tcp://pool.peryn.ai:3333` (Peryn) |
+| `-dual-user` | Your Pearl address, plus `.WORKER` if the pool takes one |
+| `-dual-password` | The pool's password, e.g. `x` (Peryn also takes options such as `x,minpay=5`) |
+
+On HiveOS, install Fl4shMiner on the rig once (a flight sheet with its Installation URL puts it
+in `/hive/miners/custom/fl4shminer`), then go back to the FCKHash flight sheet and put the flags in
+**Extra config arguments**:
+
+```
+-dual-miner /hive/miners/custom/fl4shminer/fl4shminer -dual-pool stratum+tcp://pool.peryn.ai:3333 -dual-user YOUR_PEARL_ADDRESS.%WORKER_NAME% -dual-password x
+```
+
+The [Web Panel's Control tab](../../docs/en/panel.md) has the same settings: pick `pearl` as the
+second coin and give the program's path.
+
+- **Core clock offset 0 on every card.** Fl4shMiner changes memory clocks by itself; a memory
+  clock change on a card with a core clock offset can halt the card until a reboot. Use a
+  locked core clock (`-lock-cclock`) with no `-cclock` offset on every card of the rig. Tested
+  with the miner started as root, as for overclock.
+- **What it gives:** on an RTX 5070 Ti, Keryx keeps about 95-96% of its hashrate and Pearl
+  adds about 36 TH/s, for about 18 W more per card. Whether it pays depends on the two coins'
+  prices; Fl4shMiner takes its own fee on Pearl.
+- **AI requests:** Pearl pauses on the whole rig while any card answers one and resumes right after.
+- **Not yet:** Windows. `-auto-oc` leaves the cards alone while Pearl mines beside Keryx.
+- **Its log:** `data/pearl/partner.log`.
 
 ## AI requests
 

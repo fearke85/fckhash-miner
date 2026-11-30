@@ -111,7 +111,8 @@ remotamente pelo Hub:
 
 - **Mineração e Mineração dupla:** troque de moeda, escolha presets de pools conhecidas com um
   clique, edite carteira, worker e senha, marque quais placas mineram, adicione opções validadas da
-  moeda e configure a mineração dupla (`keryxhash` + `proxima`). Cada moeda lembra a pool e a
+  moeda e configure a mineração dupla (`keryxhash` + `proxima`, ou no Linux e no HiveOS `keryxhash` + `pearl` com o
+  caminho do Fl4shMiner). Cada moeda lembra a pool e a
   carteira que você digitou para ela ao alternar entre moedas.
 - **Um único painel de Overclock com três modos:**
   - **Auto · Eco:** encontra o melhor hashrate por watt em cada placa (limite de 70 °C no core e

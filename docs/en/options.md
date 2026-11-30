@@ -180,12 +180,14 @@ coins mine with the clocks the card has.
 
 ## Two coins on the same cards
 
-Keryx can share each card with Proxima ([how to set it up](../../coins/keryx/README.md#proxima-on-the-same-cards)).
+Keryx can share each card with Proxima ([how to set it up](../../coins/keryx/README.md#proxima-on-the-same-cards)),
+or on Linux and HiveOS with Pearl through Fl4shMiner ([how](../../coins/keryx/README.md#pearl-on-the-same-cards-fl4shminer)).
 The first coin is the one `-coin` names; the second takes the `-dual-*` flags.
 
 | Option | What it does | Default |
 | --- | --- | --- |
-| `-dual proxima` | Mine a second coin on the same cards at once | |
+| `-dual proxima` | Mine a second coin on the same cards at once (`proxima`, or `pearl` with `-dual-miner`) | |
+| `-dual-miner PATH` | Linux and HiveOS: mine Pearl with Fl4shMiner beside the first coin; the full path to its program ([how to set it up](../../coins/keryx/README.md#pearl-on-the-same-cards-fl4shminer)). Implies `-dual pearl` | |
 | `-dual-pool URL` | The second coin's pool, as `-pool` | required with `-dual` |
 | `-dual-user NAME` | The second coin's pool username. `-worker` is added to it as to the wallet, or is the whole name when `-dual-user` is left out | |
 | `-dual-password TOKEN` | The second coin's pool password or token | `x` |

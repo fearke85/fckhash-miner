@@ -184,12 +184,14 @@ outras moedas mineram com o clock que a placa já tem.
 
 ## Duas moedas nas mesmas placas
 
-O Keryx pode dividir cada placa com a Proxima ([como configurar](../../coins/keryx/README.pt-BR.md#proxima-nas-mesmas-placas)).
+O Keryx pode dividir cada placa com a Proxima ([como configurar](../../coins/keryx/README.pt-BR.md#proxima-nas-mesmas-placas)),
+ou no Linux e no HiveOS com a Pearl pelo Fl4shMiner ([como](../../coins/keryx/README.pt-BR.md#pearl-nas-mesmas-placas-fl4shminer)).
 A primeira moeda é a que o `-coin` indica; a segunda usa as flags `-dual-*`.
 
 | Opção | O que faz | Padrão |
 | --- | --- | --- |
-| `-dual proxima` | Minera uma segunda moeda nas mesmas placas, ao mesmo tempo | |
+| `-dual proxima` | Minera uma segunda moeda nas mesmas placas, ao mesmo tempo (`proxima`, ou `pearl` com `-dual-miner`) | |
+| `-dual-miner CAMINHO` | Linux e HiveOS: minera Pearl com o Fl4shMiner junto com a primeira moeda; o caminho completo do programa ([como configurar](../../coins/keryx/README.pt-BR.md#pearl-nas-mesmas-placas-fl4shminer)). Vale como `-dual pearl` | |
 | `-dual-pool URL` | A pool da segunda moeda, como `-pool` | obrigatória com `-dual` |
 | `-dual-user NOME` | O usuário da segunda moeda na pool. O `-worker` é somado a ele como à carteira, ou é o nome inteiro quando o `-dual-user` fica de fora | |
 | `-dual-password TOKEN` | A senha ou o token da segunda moeda na pool | `x` |
