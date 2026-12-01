@@ -16,8 +16,8 @@ for your coin are on its page:
 
 ## Install
 
-1. Download `fckhash-windows-1.1.0.zip` from the
-   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.1.0).
+1. Download `fckhash-windows-1.1.1.zip` from the
+   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.1.1).
 2. Extract it to a folder of its own, for example `C:\fckhash`.
 3. Right-click `start-keryx.bat` (Vela: `start-vela.bat`), choose **Edit** (or open it in Notepad).
 
@@ -58,6 +58,9 @@ and shares it only when the two coins do more work together than one alone. Add 
 to `start-keryx.bat`; the [Keryx page](../coins/keryx/README.md#proxima-on-the-same-cards) has the
 pool values. A card that shares keeps the clocks and the fan you set with `-lock-cclock`,
 `-cclock` and `-fan`; auto OC leaves it alone. `-dual-keep 100` keeps a card on Keryx alone.
+
+Pearl beside Keryx through Fl4shMiner (`-dual-miner`) runs on Linux and HiveOS only: Windows
+does not let two programs run on one card at the same time.
 
 ## WSL
 

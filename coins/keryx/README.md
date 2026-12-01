@@ -45,7 +45,7 @@ Install the package with your platform's guide, then use these values.
 | Field | Value |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.1.0/fckhash-1.1.0.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.1.1/fckhash-1.1.1.tar.gz` |
 | Hash algorithm | `keryxhash` |
 | Wallet and worker template | Pool: `%WAL%.%WORKER_NAME%`. Solo: `%WAL%` |
 | Pool URL | Pool: `stratum+tcp://krx.suprnova.cc:4404`, or `stratum+ssl://krx.cryo-pool.com:5555`. Solo: `grpc://IP:PORT` of your node |
@@ -154,7 +154,9 @@ second coin and give the program's path.
   adds about 36 TH/s, for about 18 W more per card. Whether it pays depends on the two coins'
   prices; Fl4shMiner takes its own fee on Pearl.
 - **AI requests:** Pearl pauses on the whole rig while any card answers one and resumes right after.
-- **Not yet:** Windows. `-auto-oc` leaves the cards alone while Pearl mines beside Keryx.
+- **Linux and HiveOS only:** Windows does not let two programs run on one card at the same
+  time. On Windows, `-dual proxima` mines a second coin beside Keryx.
+- **Auto OC:** `-auto-oc` leaves the cards alone while Pearl mines beside Keryx.
 - **Its log:** `data/pearl/partner.log`.
 
 ## AI requests

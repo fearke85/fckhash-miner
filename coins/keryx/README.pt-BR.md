@@ -45,7 +45,7 @@ Instale o pacote pelo guia da sua plataforma e use estes valores.
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.1.0/fckhash-1.1.0.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.1.1/fckhash-1.1.1.tar.gz` |
 | Hash algorithm | `keryxhash` |
 | Wallet and worker template | Pool: `%WAL%.%WORKER_NAME%`. Solo: `%WAL%` |
 | Pool URL | Pool: `stratum+tcp://krx.suprnova.cc:4404`, ou `stratum+ssl://krx.cryo-pool.com:5555`. Solo: `grpc://IP:PORTA` do seu node |
@@ -156,8 +156,9 @@ A [aba Controle do Painel Web](../../docs/pt-BR/panel.md) tem as mesmas configur
   o Fl4shMiner cobra a própria taxa na Pearl.
 - **Pedidos de IA:** a Pearl pausa no rig inteiro enquanto qualquer placa responde um e volta logo
   em seguida.
-- **Ainda não:** Windows. O `-auto-oc` deixa as placas como estão enquanto a Pearl minera
-  junto com o Keryx.
+- **Só Linux e HiveOS:** o Windows não deixa dois programas rodarem na mesma placa ao mesmo
+  tempo. No Windows, o `-dual proxima` minera uma segunda moeda junto com o Keryx.
+- **Auto OC:** o `-auto-oc` deixa as placas como estão enquanto a Pearl minera junto com o Keryx.
 - **O log dela:** `data/pearl/partner.log`.
 
 ## Pedidos de IA

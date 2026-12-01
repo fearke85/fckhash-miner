@@ -7,6 +7,23 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.1.1 (2026-11-30)
+
+- **Pearl on every card of a mixed rig:** on a rig with RTX 50 and RTX 30 cards, 1.1.0 mined
+  Pearl on one kind of card only. Now every card mines it. On a 7-card rig (RTX 30 and two
+  RTX 5070 Ti) Pearl went from 79 to 148 TH/s while Keryx went from 10.96 to 10.80 MH/s.
+- **Keryx first, then Pearl:** Keryx starts with its overclock first, and Pearl starts once Keryx
+  mines. Pearl starts at the cards' stock clocks and gets your overclock back seconds later, once
+  it mines: an RTX 5070 Ti could halt when Pearl started under an overclock.
+- **Your clocks stay:** Fl4shMiner no longer changes the cards' clocks while it runs beside
+  FCKHash, its own restarts included.
+- **AI requests:** Pearl now stops on every card while a card answers an AI request. In 1.1.0 the
+  cards kept mining Pearl during the answer.
+- **HiveOS:** Pearl's hashrate shows per card.
+- **Windows:** Pearl beside Keryx runs on Linux and HiveOS only, because Windows does not let two
+  programs run on one card at the same time. The Windows panel no longer offers Pearl, and the
+  miner says so at start. `-dual proxima` still mines a second coin beside Keryx on Windows.
+
 ## 1.1.0 (2026-11-30)
 
 - **NEB several times faster:** against 1.0.2, an RTX 5070 Ti mines about 2.5x more on Kepler
@@ -22,7 +39,8 @@ numbers. What changed up to fear-miner 1.6.8 is in the
   about 18 W more. Keep the core clock offset at 0 on every card while it runs (a memory clock
   change under a core offset can halt a card until a reboot). On HiveOS, with Fl4shMiner installed
   on the rig, put `-dual-miner /hive/miners/custom/fl4shminer/fl4shminer -dual-pool POOL
-  -dual-user YOUR_PEARL_ADDRESS.%WORKER_NAME%` in Extra config arguments. Not yet on Windows.
+  -dual-user YOUR_PEARL_ADDRESS.%WORKER_NAME%` in Extra config arguments. Linux and HiveOS only:
+  Windows does not let two programs run on one card at the same time.
 - **Proxima dual:** a card whose split fails keeps mining Keryx alone instead of restarting the
   miner, and `log.txt` says why each card mines one or two coins.
 
