@@ -62,7 +62,7 @@ use suprnova; for AriaPool, change only the pool.
 | Field | Value |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.3.1/fckhash-1.3.1.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-1.3.5.tar.gz` |
 | Hash algorithm | `poi`, or any one from the list (see below) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `stratum+tcp://vela.suprnova.cc:7601` |

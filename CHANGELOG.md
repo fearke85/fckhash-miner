@@ -7,6 +7,41 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.3.5 (2026-12-05)
+
+Everything since 1.3.1 (1.3.2 to 1.3.4 were tests):
+
+- **Keryx: the 96 GB and 141 GB tiers start** on datacenter cards (H200 class). 1.3.1 stopped
+  right after the download, saying the model was incomplete, though the download was whole. The
+  model already on disk is used as it is.
+- **Keryx, 141 GB tier: the model's second file is checked before mining starts.** The first
+  start reads it once (a few minutes); later starts take seconds. A damaged copy is downloaded
+  again by itself.
+- **Faster starts on servers with plenty of RAM:** the model loads into the cards at the speed
+  the disk allows. Rigs with little RAM load as before.
+- **Keryx: pool connection improvements.** Better compatibility with the pools' requests.
+
+## 1.3.4 (2026-12-05)
+
+- **Keryx: pool connection improvements.** Better compatibility with the pools' requests.
+
+## 1.3.3 (2026-12-05)
+
+- **Keryx, 141 GB tier: the model's second file is checked before mining starts.** The first
+  start reads it once (a few minutes); later starts take seconds. A damaged copy is removed and
+  downloaded again by itself, and a missing one is downloaded at start. Without this check the
+  audits of that tier's AI answers could not be answered.
+- **Faster starts on servers with plenty of RAM:** the model loads into the cards and is checked
+  at the speed the disk allows, and the miner no longer reads that second file at every start.
+  Rigs with little RAM load as before.
+
+## 1.3.2 (2026-12-05)
+
+- **Keryx: the 96 GB and 141 GB tiers start** on datacenter cards (H200 class). 1.3.0
+  and 1.3.1 stopped right after the download, saying the model was incomplete, though the
+  download was whole. The model already on disk is used as it is: it is checked
+  once more at the first start, and not downloaded again.
+
 ## 1.3.1 (2026-12-05)
 
 - **Keryx H18 is live (5 December, 14:07 UTC): update now.** Versions before 1.3.1 do not mine

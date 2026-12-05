@@ -38,7 +38,7 @@ Instale o pacote seguindo o guia da sua plataforma e configure pelo
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.3.1/fckhash-1.3.1.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-1.3.5.tar.gz` |
 | Hash algorithm | `proxima` (ou coloque `-coin proxima` em Extra config arguments) |
 | Wallet and worker template | InnovLab / Suprnova: `%WAL%.%WORKER_NAME%`. AriaPool: `%WORKER_NAME%` |
 | Pool URL | `stratum+tcp://us3.innovlab.cc:19701` (ou qualquer pool da tabela acima) |
