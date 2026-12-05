@@ -16,8 +16,8 @@ for your coin are on its page:
 
 ## Install
 
-1. Download `fckhash-windows-1.1.1.zip` from the
-   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.1.1).
+1. Download `fckhash-windows-1.3.1.zip` from the
+   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.3.1).
 2. Extract it to a folder of its own, for example `C:\fckhash`.
 3. Right-click `start-keryx.bat` (Vela: `start-vela.bat`), choose **Edit** (or open it in Notepad).
 

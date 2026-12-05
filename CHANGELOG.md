@@ -7,6 +7,51 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.3.1 (2026-12-05)
+
+- **Keryx H18 is live (5 December, 14:07 UTC): update now.** Versions before 1.3.1 do not mine
+  Keryx any more: the pools refuse them, 1.3.0 included. 1.3.1 mines on every Keryx pool again.
+- **AI answers for the eight new models**, on pool and solo rigs, and the audits of those
+  answers (from 1.3.0, which was a test version).
+- **The card keeps mining while it answers:** measured on PCIe x1 risers, an AI answer takes
+  1-1.5 s on the 8 GB and 12 GB tiers and 2.5-3.5 s on the 16 GB tier.
+- **16 GB cards without a monitor serve the 16 GB tier** (measured on an RTX 5070 Ti). A pool rig
+  whose AI cannot run keeps mining without AI answers, and says so in its log.
+- **Solo rigs:** keep the rig's data folder; the answers kept there are what its audits are
+  opened from.
+
+## 1.3.0 (2026-12-05)
+
+- **Keryx H18 with AI answers:** this is the version for the H18 switch (block DAA 171,205,000,
+  5 December, afternoon UTC). It mines the eight new models and answers their AI requests, for
+  pool and solo rigs, and the audits of those answers. **Install it when the switch happens, not
+  before:** it cannot mine the old network. 1.2.0 was a test version that only mined.
+- **The card keeps mining while it answers:** an AI request pauses the card's mining for the
+  answer only, and does not load the model again. Measured on PCIe x1 risers: 1-1.5 s on the 8 GB
+  and 12 GB tiers, 2.5-3.5 s on the 16 GB tier (it was 6-19 s in the builds before).
+- **16 GB cards without a monitor serve the 16 GB tier** (measured on an RTX 5070 Ti).
+- **A pool rig whose AI cannot run keeps mining** without AI answers, and says so in its log,
+  instead of stopping.
+- **Smaller pool messages** on pools that offer compressed jobs and shares (Suprnova, Communist).
+- **Solo rigs:** keep the rig's data folder; the answers kept there are what its audits are
+  opened from.
+
+## 1.2.0 (2026-12-04)
+
+- **Keryx H18:** the network switches to eight new models at block DAA 171,205,000 (about
+  5 December, afternoon UTC). This version mines the new lineup only, so **install it when the
+  switch happens, not before**: until then it cannot mine the old network. Cards pick their tier
+  by memory: 8 GB, 12 GB, 16 GB, 24 GB, 32 GB, and 80, 96 and 141 GB datacenter cards. The new
+  models download at the first start, which takes a while: leave disk room (4.5 GB to 249 GB
+  per tier).
+- **No AI answers in this version:** it declares no model, so the pool sends it no AI request,
+  and it only mines. AI answers for the new models come in a later version. A rig on solo mining
+  should stay on the previous version until then.
+- **Datacenter cards:** H100, H200 and B200 are supported for mining; they have not been tested
+  on real hardware yet.
+- **Memory floors:** an RTX 3080 10 GB mines the 8 GB tier, and a 16 GB card with a monitor
+  attached mines the 12 GB tier.
+
 ## 1.1.1 (2026-11-30)
 
 - **Pearl on every card of a mixed rig:** on a rig with RTX 50 and RTX 30 cards, 1.1.0 mined
