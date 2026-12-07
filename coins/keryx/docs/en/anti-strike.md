@@ -51,8 +51,8 @@ miner costs the whole cut for a day.
 ## Using it
 
 Add `--anti-strike` after `--` in your solo line. It needs `--node` and is refused with `--pool`
-(a pool rig has no tier group of its own) and with `--greedy` (the cards move between a pool and the
-node). With several rigs on one payout address, give it to each of them.
+(a pool rig has no tier group of its own). With several rigs on one payout address, give it to
+each of them.
 
 See [solo mining](solo.md) for the rest of the setup and
 [troubleshooting](troubleshooting.md) for `MISSED` lines.

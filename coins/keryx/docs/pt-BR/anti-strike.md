@@ -51,8 +51,8 @@ minerador suspenso custa a parte inteira por um dia.
 ## Como usar
 
 Coloque `--anti-strike` depois de `--` na sua linha solo. Ela precisa de `--node` e é recusada com
-`--pool` (uma rig de pool não tem grupo de tier próprio) e com `--greedy` (as placas se movem entre
-uma pool e o node). Com várias rigs no mesmo endereço de pagamento, use em cada uma.
+`--pool` (uma rig de pool não tem grupo de tier próprio). Com várias rigs no mesmo endereço de
+pagamento, use em cada uma.
 
 Veja [mineração solo](solo.md) para o resto da configuração e
 [problemas](troubleshooting.md) para as linhas `MISSED`.
