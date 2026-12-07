@@ -7,6 +7,22 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.4.0 (2026-12-07)
+
+- **Keryx: the AI model stays loaded and the card keeps mining.** The card that answers a tier's
+  AI requests no longer stops mining while it waits for one: it pauses for the request, a fraction
+  of a second to a few seconds for the setup, and mines again. Measured on an RTX 3090: 2.0 MH/s
+  at every tier, within 1% with the model loaded.
+- **Keryx: every AI request gets the full 32k-token window**, on every tier. Long prompts are
+  answered on the same pass, with no reload.
+- **Keryx: one card per tier answers AI.** The start checks the tier's cards in order with the
+  real checks. A card that fails keeps mining and the next one takes over; the other cards of the
+  tier are never interrupted by a request.
+- **Keryx: smaller cards reach higher tiers.** A 16 GB card (RTX 5070 Ti) mines tier 2 and answers
+  its requests, and a 24 GB card (RTX 3090, 4090) mines tier 3, with a monitor attached too. Tiers 4
+  and up keep their model loaded the same way; their memory needs rose by about 0.5 GB and have not
+  been validated on a card yet.
+
 ## 1.3.5 (2026-12-05)
 
 Everything since 1.3.1 (1.3.2 to 1.3.4 were tests):

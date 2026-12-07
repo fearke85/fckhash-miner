@@ -5,7 +5,7 @@
 How to install FCKHash on Windows, for any coin. Visual guide to the built-in web panel
 (`http://127.0.0.1:4455` or `http://RIG-IP:4455`): [Web Panel & Multi-Rig Hub](panel.md). The values
 for your coin are on its page:
-[Keryx](../../coins/keryx/README.md#start-keryxsh-linux-and-start-keryxbat-windows), [Vela](../../coins/vela/README.md#start-velash-linux-and-start-velabat-windows), [Proxima](../../coins/proxima/README.md#start-proximash-linux-and-start-proximabat-windows), [NEB](../../coins/neb/README.md#start-nebsh-linux-and-start-nebbat-windows), [Numen](../../coins/numen/README.md#start-numensh-linux-and-start-numenbat-windows), [Vearl](../../coins/vearl/README.md#start-vearlsh-linux-and-start-vearlbat-windows).
+[Keryx](../../coins/keryx/README.md#start-keryxsh-linux-and-start-keryxbat-windows), [Vela](../../coins/vela/README.md#start-velash-linux-and-start-velabat-windows), [Proxima](../../coins/proxima/README.md#start-proximash-linux-and-start-proximabat-windows), [NEB](../../coins/neb/README.md#start-nebsh-linux-and-start-nebbat-windows), [Numen](../../coins/numen/README.md#start-numensh-linux-and-start-numenbat-windows).
 
 ## Before you start
 
@@ -16,8 +16,8 @@ for your coin are on its page:
 
 ## Install
 
-1. Download `fckhash-windows-1.3.5.zip` from the
-   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.3.5).
+1. Download `fckhash-windows-1.4.0.zip` from the
+   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.0).
 2. Extract it to a folder of its own, for example `C:\fckhash`.
 3. Right-click `start-keryx.bat` (Vela: `start-vela.bat`), choose **Edit** (or open it in Notepad).
 

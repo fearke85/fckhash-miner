@@ -4,7 +4,7 @@
 
 Como instalar o FCKHash numa máquina Linux comum, fora do HiveOS, para qualquer moeda. Guia visual do
 painel web integrado (`http://IP-DA-RIG:4455`): [Painel Web e Hub Multi-Rig](panel.md). Os
-valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt-BR.md#start-keryxsh-linux-e-start-keryxbat-windows), [Vela](../../coins/vela/README.pt-BR.md#start-velash-linux-e-start-velabat-windows), [Proxima](../../coins/proxima/README.pt-BR.md#start-proximash-linux-e-start-proximabat-windows), [NEB](../../coins/neb/README.pt-BR.md#start-nebsh-linux-e-start-nebbat-windows), [Numen](../../coins/numen/README.pt-BR.md#start-numensh-linux-e-start-numenbat-windows), [Vearl](../../coins/vearl/README.pt-BR.md#start-vearlsh-linux-e-start-vearlbat-windows).
+valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt-BR.md#start-keryxsh-linux-e-start-keryxbat-windows), [Vela](../../coins/vela/README.pt-BR.md#start-velash-linux-e-start-velabat-windows), [Proxima](../../coins/proxima/README.pt-BR.md#start-proximash-linux-e-start-proximabat-windows), [NEB](../../coins/neb/README.pt-BR.md#start-nebsh-linux-e-start-nebbat-windows), [Numen](../../coins/numen/README.pt-BR.md#start-numensh-linux-e-start-numenbat-windows).
 
 ## Antes de começar
 
@@ -16,8 +16,8 @@ valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt
 ## Instalar
 
 ```
-wget https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-linux-1.3.5.tar.gz
-tar -xzf fckhash-linux-1.3.5.tar.gz
+wget https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-linux-1.4.0.tar.gz
+tar -xzf fckhash-linux-1.4.0.tar.gz
 cd fckhash
 nano start-keryx.sh        # Vela: start-vela.sh
 ```

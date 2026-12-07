@@ -8,8 +8,7 @@ Como instalar o FCKHash no HiveOS, para qualquer moeda. Guia visual do painel we
 [Vela](../../coins/vela/README.pt-BR.md#flight-sheet-na-hiveos),
 [Proxima](../../coins/proxima/README.pt-BR.md#flight-sheet-no-hiveos),
 [NEB](../../coins/neb/README.pt-BR.md#flight-sheet-no-hiveos),
-[Numen](../../coins/numen/README.pt-BR.md#flight-sheet-na-hiveos),
-[Vearl](../../coins/vearl/README.pt-BR.md#flight-sheet-na-hiveos).
+[Numen](../../coins/numen/README.pt-BR.md#flight-sheet-na-hiveos).
 
 ## Antes de começar
 
@@ -24,7 +23,7 @@ Crie um flight sheet com o miner **Custom**:
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-1.3.5.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-1.4.0.tar.gz` |
 | Hash algorithm | da página da sua moeda |
 | Wallet and worker template | da página da sua moeda |
 | Pool URL | da página da sua moeda |
@@ -39,15 +38,15 @@ Aplique o flight sheet. O painel mostra o hashrate quando as placas começam a m
 ## Instalar pelo console da rig
 
 ```
-/hive/miners/custom/custom-get https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-1.3.5.tar.gz
+/hive/miners/custom/custom-get https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-1.4.0.tar.gz
 ```
 
 Adicione `-f` para reinstalar.
 
 ## Atualizar para uma versão nova
 
-Troque a versão na Installation URL, nos dois lugares: em `v1.3.5` e em
-`fckhash-1.3.5.tar.gz`. O resto do flight sheet continua igual. Com a URL antiga, a rig
+Troque a versão na Installation URL, nos dois lugares: em `v1.4.0` e em
+`fckhash-1.4.0.tar.gz`. O resto do flight sheet continua igual. Com a URL antiga, a rig
 continua instalando a versão antiga.
 
 Tudo o que o miner guarda (modelos, chaves, configurações, o log) fica em `/var/lib/fckhash`

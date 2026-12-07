@@ -48,7 +48,7 @@ The wallet is your NEB bech32m payout address (`neb1...`).
 | Field | Value |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-1.3.5.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-1.4.0.tar.gz` |
 | Hash algorithm | `neb` (or put `-coin neb` in Extra config arguments) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `neb.ariabrain.com:3370` or `stratum+tcp://neb.suprnova.cc:7804` |

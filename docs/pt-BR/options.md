@@ -6,7 +6,7 @@ Opções que funcionam igual para todas as moedas. Guia visual do painel integra
 [Painel Web e Hub Multi-Rig](panel.md). As opções de cada moeda estão na página dela:
 [Keryx](../../coins/keryx/docs/pt-BR/options.md), [Vela](../../coins/vela/README.pt-BR.md#opções-do-vela),
 [Proxima](../../coins/proxima/README.pt-BR.md#opções-da-proxima), [NEB](../../coins/neb/README.pt-BR.md#opções-da-neb),
-[Numen](../../coins/numen/README.pt-BR.md#opções-do-numen), [Vearl](../../coins/vearl/README.pt-BR.md#opções-do-vearl).
+[Numen](../../coins/numen/README.pt-BR.md#opções-do-numen).
 
 ## Onde colocar as opções
 
@@ -30,7 +30,7 @@ Caminhos são uma palavra só, sem aspas.
 
 | Opção | O que faz | Padrão |
 | --- | --- | --- |
-| `-coin keryxhash` | Moeda a minerar: `keryxhash`, `vela`, `proxima`, `neb`, `numen` ou `vearl`. Igual ao positional; os dois juntos, vale `-coin` | obrigatório |
+| `-coin keryxhash` | Moeda a minerar: `keryxhash`, `vela`, `proxima`, `neb` ou `numen`. Igual ao positional; os dois juntos, vale `-coin` | obrigatório |
 | `-device 0,2,5` | Minera só nessas placas, pelos números que o miner mostra | `all` |
 | `-pool host:porta` | Pool onde minerar: `host:porta`, `stratum+tcp://host:porta` (simples) ou `stratum+ssl://host:porta` (criptografado) | definido pelo lançador |
 | `-node grpc://IP:PORTA` | Seu node, para minerar solo | definido pelo lançador |

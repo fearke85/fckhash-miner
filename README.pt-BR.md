@@ -6,7 +6,7 @@ Antes chamado fear-miner: o mesmo miner, as mesmas configurações. A FCKHash 1.
 
 Miner multi-algoritmo para GPUs NVIDIA. Pacotes para HiveOS, Linux e Windows.
 
-[![release](https://img.shields.io/badge/release-1.3.5-2b7bd6)](https://github.com/fearke85/fckhash-miner/releases/tag/v1.3.5)
+[![release](https://img.shields.io/badge/release-1.4.0-2b7bd6)](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.0)
 ![HiveOS](https://img.shields.io/badge/HiveOS-jammy-3a9a3a)
 ![Linux](https://img.shields.io/badge/Linux-glibc%202.35%2B-3a9a3a)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-3a9a3a)
@@ -24,23 +24,22 @@ as opções próprias.
 | Proxima | `proxima` | NVIDIA Turing ou mais nova (sozinha ou em dual com Keryx) | [coins/proxima](coins/proxima/README.pt-BR.md) |
 | NEB | `neb` | NVIDIA Turing ou mais nova | [coins/neb](coins/neb/README.pt-BR.md) |
 | Numen | `numen` | NVIDIA Turing ou mais nova | [coins/numen](coins/numen/README.pt-BR.md) |
-| Vearl (testnet) | `vearl` | NVIDIA Turing com tensor cores, ou mais nova | [coins/vearl](coins/vearl/README.pt-BR.md) |
 
 > [!WARNING]
 > **Keryx:** o hard fork H16 ativa em 07/11/2026. A partir daí, versões anteriores à 1.6.0 são inválidas.
 > Veja [coins/keryx](coins/keryx/README.pt-BR.md).
 
-## Download: 1.3.5 (2026-12-05)
+## Download: 1.4.0 (2026-12-07)
 
 Um pacote por plataforma. Ele minera todas as moedas da tabela acima.
 
 | Plataforma | Arquivo | Guia de instalação |
 | --- | --- | --- |
-| HiveOS | [fckhash-1.3.5.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-1.3.5.tar.gz) | [docs/pt-BR/hiveos.md](docs/pt-BR/hiveos.md) |
-| Linux | [fckhash-linux-1.3.5.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-linux-1.3.5.tar.gz) | [docs/pt-BR/linux.md](docs/pt-BR/linux.md) |
-| Windows | [fckhash-windows-1.3.5.zip](https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-windows-1.3.5.zip) | [docs/pt-BR/windows.md](docs/pt-BR/windows.md) |
+| HiveOS | [fckhash-1.4.0.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-1.4.0.tar.gz) | [docs/pt-BR/hiveos.md](docs/pt-BR/hiveos.md) |
+| Linux | [fckhash-linux-1.4.0.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-linux-1.4.0.tar.gz) | [docs/pt-BR/linux.md](docs/pt-BR/linux.md) |
+| Windows | [fckhash-windows-1.4.0.zip](https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-windows-1.4.0.zip) | [docs/pt-BR/windows.md](docs/pt-BR/windows.md) |
 
-O que mudou: [notas da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.3.5) ·
+O que mudou: [notas da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.0) ·
 [CHANGELOG](CHANGELOG.md) (em inglês). Os checksums estão na página da release.
 
 ## Como começar
@@ -71,13 +70,13 @@ Guia visual completo: **[Painel Web e Hub Multi-Rig](docs/pt-BR/panel.md)**
 
 ## Documentação
 
-| Assunto | Para todas as moedas | Keryx | Vela | Proxima | NEB | Numen | Vearl |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Instalação | [HiveOS](docs/pt-BR/hiveos.md) · [Linux](docs/pt-BR/linux.md) · [Windows](docs/pt-BR/windows.md) | [Configuração](coins/keryx/README.pt-BR.md#configurações) | [Configuração](coins/vela/README.pt-BR.md#configuração) | [Configuração](coins/proxima/README.pt-BR.md#configuração) | [Configuração](coins/neb/README.pt-BR.md#configuração) | [Configuração](coins/numen/README.pt-BR.md#configuração) | [Configuração](coins/vearl/README.pt-BR.md#configuração) |
-| Painel Web | [Guia do Painel e Hub](docs/pt-BR/panel.md) | [Aba Keryx IA](docs/pt-BR/panel.md#aba-exclusiva-da-moeda-keryx-pedidos-de-ia-e-tiers) | | [Mineração dupla](docs/pt-BR/panel.md#controle-overclock-manual-ao-vivo-e-auto-oc) | | | |
-| Opções | [Opções do miner](docs/pt-BR/options.md) | [Opções Keryx](coins/keryx/docs/pt-BR/options.md) | [Opções Vela](coins/vela/README.pt-BR.md#opções-do-vela) | [Opções Proxima](coins/proxima/README.pt-BR.md#opções-da-proxima) | [Opções NEB](coins/neb/README.pt-BR.md#opções-da-neb) | [Opções Numen](coins/numen/README.pt-BR.md#opções-do-numen) | [Opções Vearl](coins/vearl/README.pt-BR.md#opções-do-vearl) |
-| Problemas | [Solução de problemas](docs/pt-BR/troubleshooting.md) | [Problemas Keryx](coins/keryx/docs/pt-BR/troubleshooting.md) | [Problemas Vela](coins/vela/README.pt-BR.md#problemas) | | [Problemas NEB](coins/neb/README.pt-BR.md#problemas) | [Problemas Numen](coins/numen/README.pt-BR.md#problemas) | [Problemas Vearl](coins/vearl/README.pt-BR.md#problemas) |
-| Mineração solo | | [Keryx solo](coins/keryx/docs/pt-BR/solo.md) | [Vela solo](coins/vela/README.pt-BR.md#solo-no-seu-próprio-node) | [Proxima solo](coins/proxima/README.pt-BR.md#solo-no-seu-próprio-node-proxima-proxi-node-mine) | [NEB solo](coins/neb/README.pt-BR.md#solo-no-seu-próprio-node-neb) | [Numen solo](coins/numen/README.pt-BR.md#solo-pela-rplant) | [Vearl solo](coins/vearl/README.pt-BR.md#solo) |
+| Assunto | Para todas as moedas | Keryx | Vela | Proxima | NEB | Numen |
+| --- | --- | --- | --- | --- | --- | --- |
+| Instalação | [HiveOS](docs/pt-BR/hiveos.md) · [Linux](docs/pt-BR/linux.md) · [Windows](docs/pt-BR/windows.md) | [Configuração](coins/keryx/README.pt-BR.md#configurações) | [Configuração](coins/vela/README.pt-BR.md#configuração) | [Configuração](coins/proxima/README.pt-BR.md#configuração) | [Configuração](coins/neb/README.pt-BR.md#configuração) | [Configuração](coins/numen/README.pt-BR.md#configuração) |
+| Painel Web | [Guia do Painel e Hub](docs/pt-BR/panel.md) | [Aba Keryx IA](docs/pt-BR/panel.md#aba-exclusiva-da-moeda-keryx-pedidos-de-ia-e-tiers) | | [Mineração dupla](docs/pt-BR/panel.md#controle-overclock-manual-ao-vivo-e-auto-oc) | | |
+| Opções | [Opções do miner](docs/pt-BR/options.md) | [Opções Keryx](coins/keryx/docs/pt-BR/options.md) | [Opções Vela](coins/vela/README.pt-BR.md#opções-do-vela) | [Opções Proxima](coins/proxima/README.pt-BR.md#opções-da-proxima) | [Opções NEB](coins/neb/README.pt-BR.md#opções-da-neb) | [Opções Numen](coins/numen/README.pt-BR.md#opções-do-numen) |
+| Problemas | [Solução de problemas](docs/pt-BR/troubleshooting.md) | [Problemas Keryx](coins/keryx/docs/pt-BR/troubleshooting.md) | [Problemas Vela](coins/vela/README.pt-BR.md#problemas) | | [Problemas NEB](coins/neb/README.pt-BR.md#problemas) | [Problemas Numen](coins/numen/README.pt-BR.md#problemas) |
+| Mineração solo | | [Keryx solo](coins/keryx/docs/pt-BR/solo.md) | [Vela solo](coins/vela/README.pt-BR.md#solo-no-seu-próprio-node) | [Proxima solo](coins/proxima/README.pt-BR.md#solo-no-seu-próprio-node-proxima-proxi-node-mine) | [NEB solo](coins/neb/README.pt-BR.md#solo-no-seu-próprio-node-neb) | [Numen solo](coins/numen/README.pt-BR.md#solo-pela-rplant) |
 
 ## Ferramentas da comunidade
 

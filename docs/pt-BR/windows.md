@@ -4,7 +4,7 @@
 
 Como instalar o FCKHash no Windows, para qualquer moeda. Guia visual do painel web integrado
 (`http://127.0.0.1:4455` ou `http://IP-DA-RIG:4455`): [Painel Web e Hub Multi-Rig](panel.md). Os
-valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt-BR.md#start-keryxsh-linux-e-start-keryxbat-windows), [Vela](../../coins/vela/README.pt-BR.md#start-velash-linux-e-start-velabat-windows), [Proxima](../../coins/proxima/README.pt-BR.md#start-proximash-linux-e-start-proximabat-windows), [NEB](../../coins/neb/README.pt-BR.md#start-nebsh-linux-e-start-nebbat-windows), [Numen](../../coins/numen/README.pt-BR.md#start-numensh-linux-e-start-numenbat-windows), [Vearl](../../coins/vearl/README.pt-BR.md#start-vearlsh-linux-e-start-vearlbat-windows).
+valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt-BR.md#start-keryxsh-linux-e-start-keryxbat-windows), [Vela](../../coins/vela/README.pt-BR.md#start-velash-linux-e-start-velabat-windows), [Proxima](../../coins/proxima/README.pt-BR.md#start-proximash-linux-e-start-proximabat-windows), [NEB](../../coins/neb/README.pt-BR.md#start-nebsh-linux-e-start-nebbat-windows), [Numen](../../coins/numen/README.pt-BR.md#start-numensh-linux-e-start-numenbat-windows).
 
 ## Antes de começar
 
@@ -16,8 +16,8 @@ valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt
 
 ## Instalar
 
-1. Baixe o `fckhash-windows-1.3.5.zip` na
-   [página da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.3.5).
+1. Baixe o `fckhash-windows-1.4.0.zip` na
+   [página da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.0).
 2. Extraia numa pasta só dele, por exemplo `C:\fckhash`.
 3. Clique com o botão direito no `start-keryx.bat` (Vela: `start-vela.bat`) e escolha **Editar** (ou abra no Bloco de Notas).
 

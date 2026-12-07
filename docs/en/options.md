@@ -6,7 +6,7 @@ Options that work the same for every coin. Visual guide to the built-in web pane
 [Web Panel & Multi-Rig Hub](panel.md). Coin options are on each coin's page:
 [Keryx](../../coins/keryx/docs/en/options.md), [Vela](../../coins/vela/README.md#vela-options),
 [Proxima](../../coins/proxima/README.md#proxima-options), [NEB](../../coins/neb/README.md#neb-options),
-[Numen](../../coins/numen/README.md#numen-options), [Vearl](../../coins/vearl/README.md#vearl-options).
+[Numen](../../coins/numen/README.md#numen-options).
 
 ## Where options go
 
@@ -30,7 +30,7 @@ Paths are one word, with no quotes.
 
 | Option | What it does | Default |
 | --- | --- | --- |
-| `-coin keryxhash` | Coin to mine: `keryxhash`, `vela`, `proxima`, `neb`, `numen` or `vearl`. Same as a positional coin name; when both are set, `-coin` wins | required |
+| `-coin keryxhash` | Coin to mine: `keryxhash`, `vela`, `proxima`, `neb` or `numen`. Same as a positional coin name; when both are set, `-coin` wins | required |
 | `-device 0,2,5` | Mine on these cards only, by the numbers the miner shows | `all` |
 | `-pool host:port` | Pool to mine on: `host:port`, `stratum+tcp://host:port` (plain) or `stratum+ssl://host:port` (encrypted) | set by the launcher |
 | `-node grpc://IP:PORT` | Your node, for solo mining | set by the launcher |

@@ -32,7 +32,7 @@ once. On a network you share with people you do not trust, close it with `-panel
 When you start FCKHash on a new Linux or Windows machine (or press **Setup wizard** in the Control
 tab), the 5-step wizard sets the rig up without editing a `.sh` or `.bat` file:
 
-1. **Coin:** pick any supported coin (`keryxhash`, `vela`, `proxima`, `neb`, `numen`, `vearl`) and
+1. **Coin:** pick any supported coin (`keryxhash`, `vela`, `proxima`, `neb`, `numen`) and
    optionally turn on **Dual mining** (`keryxhash` + `proxima` on the same cards).
 2. **Pool & wallet:** switch between **Pool** and **Solo**, pick a known pool with one click, and
    enter your payout address and worker name.

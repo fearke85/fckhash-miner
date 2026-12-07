@@ -4,7 +4,7 @@
 
 How to install FCKHash on a plain Linux machine, outside HiveOS, for any coin. Visual guide to the
 built-in web panel (`http://RIG-IP:4455`): [Web Panel & Multi-Rig Hub](panel.md). The values for
-your coin are on its page: [Keryx](../../coins/keryx/README.md#start-keryxsh-linux-and-start-keryxbat-windows), [Vela](../../coins/vela/README.md#start-velash-linux-and-start-velabat-windows), [Proxima](../../coins/proxima/README.md#start-proximash-linux-and-start-proximabat-windows), [NEB](../../coins/neb/README.md#start-nebsh-linux-and-start-nebbat-windows), [Numen](../../coins/numen/README.md#start-numensh-linux-and-start-numenbat-windows), [Vearl](../../coins/vearl/README.md#start-vearlsh-linux-and-start-vearlbat-windows).
+your coin are on its page: [Keryx](../../coins/keryx/README.md#start-keryxsh-linux-and-start-keryxbat-windows), [Vela](../../coins/vela/README.md#start-velash-linux-and-start-velabat-windows), [Proxima](../../coins/proxima/README.md#start-proximash-linux-and-start-proximabat-windows), [NEB](../../coins/neb/README.md#start-nebsh-linux-and-start-nebbat-windows), [Numen](../../coins/numen/README.md#start-numensh-linux-and-start-numenbat-windows).
 
 ## Before you start
 
@@ -15,8 +15,8 @@ your coin are on its page: [Keryx](../../coins/keryx/README.md#start-keryxsh-lin
 ## Install
 
 ```
-wget https://github.com/fearke85/fckhash-miner/releases/download/v1.3.5/fckhash-linux-1.3.5.tar.gz
-tar -xzf fckhash-linux-1.3.5.tar.gz
+wget https://github.com/fearke85/fckhash-miner/releases/download/v1.4.0/fckhash-linux-1.4.0.tar.gz
+tar -xzf fckhash-linux-1.4.0.tar.gz
 cd fckhash
 nano start-keryx.sh        # Vela: start-vela.sh
 ```
