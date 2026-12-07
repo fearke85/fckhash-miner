@@ -7,6 +7,13 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.4.1 (2026-12-07)
+
+- **Keryx, solo: tier 0 and tier 1 requests are answered again.** On a rig serving the small
+  tiers, every request was answered by the card but never published, so each one ended as a miss
+  and counted toward a strike. The answers now go out. Update every solo rig that serves tier 0
+  or 1.
+
 ## 1.4.0 (2026-12-07)
 
 - **Keryx: the AI model stays loaded and the card keeps mining.** The card that answers a tier's
