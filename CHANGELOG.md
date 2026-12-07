@@ -22,6 +22,14 @@ numbers. What changed up to fear-miner 1.6.8 is in the
   its requests, and a 24 GB card (RTX 3090, 4090) mines tier 3, with a monitor attached too. Tiers 4
   and up keep their model loaded the same way; their memory needs rose by about 0.5 GB and have not
   been validated on a card yet.
+- **Keryx, solo: new `--anti-strike` option for a rig left running alone.** The node suspends a
+  miner's cut for 24 hours after three strikes, and a strike counts when the rig misses a request
+  of its tier. With the option, a strike makes the rig test its AI answers, and when the free hour
+  after a strike is ending a tier stops mining while it cannot answer: every card of it resting
+  after a crash, your answers' checks cannot be followed, the node is away, or a test failed. It
+  mines again as soon as the cause is gone. Off by default, only with `--node`; it costs that
+  tier's hashrate while stopped. Details in the Keryx options page.
+- Updated libraries.
 
 ## 1.3.5 (2026-12-05)
 
