@@ -53,6 +53,8 @@ answer them in time. A request your rig does not answer counts as a strike again
 address. The miner answers them by itself. Keep it running, keep the cards stable, and check
 `log.txt`: each request has a line there, and a `MISSED` line says why one was late.
 
+A rig left running alone can be kept from suspension with [`--anti-strike`](anti-strike.md).
+
 If you run several rigs on one payout address, every tier any of them mines must be answered by at
 least one of them.
 

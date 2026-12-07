@@ -54,6 +54,8 @@ responder a tempo. Um pedido que a sua rig não responde conta como strike contr
 pagamento. O miner responde sozinho. Mantenha ele rodando, mantenha as placas estáveis e confira o
 `log.txt`: cada pedido tem uma linha lá, e uma linha `MISSED` diz por que um pedido atrasou.
 
+Uma rig deixada rodando sozinha pode ser protegida da suspensão com [`--anti-strike`](anti-strike.md).
+
 Se você roda várias rigs no mesmo endereço de pagamento, cada tier que qualquer uma delas minera
 precisa ser respondido por pelo menos uma delas.
 

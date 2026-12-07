@@ -21,7 +21,7 @@ is still accepted.
 | `--headless` | Rig with no monitor: 10 GB cards mine a higher tier. Already on in HiveOS |
 | `--inference-gpu N` | Card number that answers every AI request. `auto` picks one for you |
 | `--escrow-cert HEX` | Solo, first start: the escrow cert from your wallet ([solo mining](solo.md)) |
-| `--anti-strike` | Solo, for a rig left running alone: keeps the node from suspending it. After a strike the rig tests its AI answers, and when the strike's free hour is ending a tier stops mining while it cannot answer (every card of it resting after a crash, the checks of your AI answers cannot be followed, the node away, or a failed test). It mines again when the cause is gone. Costs that tier's hashrate meanwhile |
+| `--anti-strike` | Solo, for a rig left running alone: keeps the node from suspending it. After a strike the rig tests its AI answers, and when the strike's free hour is ending a tier stops mining while it cannot answer (every card of it resting after a crash, the checks of your AI answers cannot be followed, the node away, or a failed test). It mines again when the cause is gone. Costs that tier's hashrate meanwhile. [More](anti-strike.md) |
 | `--escrow-claim grpc://IP:PORT` | Pool rig: claim matured escrow through this node |
 | `--escrow-dir PATH` | Folder that holds one subfolder per wallet (`escrow.key`, `escrow.cert`, `escrow.state.json`). Default `keryx/escrow` in the data folder |
 | `--models-dir PATH` | Folder for the models. Default `keryx/models` in the data folder |

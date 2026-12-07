@@ -21,7 +21,7 @@ antiga ainda é aceito.
 | `--headless` | Rig sem monitor: placas de 10 GB mineram um tier maior. Já vem ligado no HiveOS |
 | `--inference-gpu N` | Número da placa que responde todos os pedidos de IA. `auto` escolhe por você |
 | `--escrow-cert HEX` | Solo, primeira execução: o escrow cert da sua carteira ([mineração solo](solo.md)) |
-| `--anti-strike` | Solo, para rig deixada rodando sozinha: evita que o node a suspenda. Depois de um strike a rig testa as respostas de IA, e quando a hora de graça do strike está acabando um tier para de minerar enquanto não consegue responder (todas as placas dele descansando depois de uma queda, as verificações das suas respostas de IA sem conseguir ser acompanhadas, node fora, ou teste que falhou). Volta a minerar quando a causa some. Custa o hashrate desse tier nesse tempo |
+| `--anti-strike` | Solo, para rig deixada rodando sozinha: evita que o node a suspenda. Depois de um strike a rig testa as respostas de IA, e quando a hora de graça do strike está acabando um tier para de minerar enquanto não consegue responder (todas as placas dele descansando depois de uma queda, as verificações das suas respostas de IA sem conseguir ser acompanhadas, node fora, ou teste que falhou). Volta a minerar quando a causa some. Custa o hashrate desse tier nesse tempo. [Mais](anti-strike.md) |
 | `--escrow-claim grpc://IP:PORTA` | Rig de pool: resgata o escrow maduro por este node |
 | `--escrow-dir CAMINHO` | Pasta com uma subpasta por carteira (`escrow.key`, `escrow.cert`, `escrow.state.json`). Padrão `keryx/escrow` na pasta de dados |
 | `--models-dir CAMINHO` | Pasta dos modelos. Padrão `keryx/models` na pasta de dados |
