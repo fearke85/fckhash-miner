@@ -7,6 +7,17 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.4.2 (2026-12-08)
+
+- **Pools on an encrypted port work again.** FCKHash 1.4.0 and 1.4.1 stopped within seconds of
+  connecting to a pool through `stratum+ssl://` (for example Cryo Pool or Suprnova's SSL port),
+  restarted, and stopped again. Plain ports were not affected. Update every rig that mines on an
+  encrypted port.
+- **Keryx: a failed audit answer now leaves its reason on disk.** When the rig cannot answer part
+  of an audit, the log still says only that it failed; the reason is saved in
+  `diagnostics/ai-failures.jsonl` inside the Keryx data folder (256 KiB at most). Send that file to
+  support when audits fail.
+
 ## 1.4.1 (2026-12-07)
 
 - **Keryx, solo: tier 0 and tier 1 requests are answered again.** On a rig serving the small
