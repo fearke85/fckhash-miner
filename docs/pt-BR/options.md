@@ -140,8 +140,9 @@ outras moedas mineram com o clock que a placa já tem.
 | `-auto-oc` | O miner encontra o clock do core, o undervolt, a memória e a ventoinha de cada placa, e guarda |
 | `-eco` | Com `-auto-oc`, o padrão: o melhor hashrate por watt, placas a no máximo 70 °C |
 | `-boost` | Com `-auto-oc`: mais hashrate enquanto a energia extra compensa, placas a no máximo 75 °C |
-| `-retune` | Com `-auto-oc`: ajusta todas as placas de novo. `-retune 1,3` só as placas 1 e 3 |
-| `-max-fan` | Com `-auto-oc`: o máximo de ventoinha que o miner pode usar, em porcentagem. Padrão 100. `-max-fan 80,*,100` por placa |
+| `-offset-tuning` | Sem `-auto-oc`: o miner ajusta os offsets de core e de memória de cada placa a partir do `-cclock` e do `-mclock` que você definiu, e guarda. Veja abaixo |
+| `-retune` | Com `-auto-oc` ou `-offset-tuning`: ajusta todas as placas de novo. `-retune 1,3` só as placas 1 e 3 |
+| `-max-fan` | Com `-auto-oc` ou `-offset-tuning`: o máximo de ventoinha que o miner pode usar, em porcentagem. Padrão 100. `-max-fan 80,*,100` por placa |
 
 ```
 -auto-oc              eco em todas as placas
@@ -149,6 +150,31 @@ outras moedas mineram com o clock que a placa já tem.
 -auto-oc -retune 2    eco, e ajusta a placa 2 de novo
 -auto-oc -max-fan 80  eco, e a ventoinha nunca passa de 80%
 ```
+
+### Ajustar só os offsets: `-offset-tuning`
+
+Para rigs em que você define os clocks. Acrescente `-offset-tuning` (sem `-auto-oc`) e cada placa
+parte do `-cclock` e do `-mclock` que você passou; o miner procura os offsets de core e de memória
+com o melhor hashrate por watt, placas a no máximo 70 °C, e guarda o resultado.
+
+```
+-lock-cclock 2200 -cclock 600 -fan 85 -offset-tuning
+```
+
+- Seu `-lock-cclock`, `-lock-mclock`, `-pl` e `-fan` não são alterados. Uma placa sem
+  `-lock-cclock` fica travada no mesmo clock seguro de partida do `-auto-oc`, e uma placa sem
+  `-cclock` ou `-mclock` parte como o `-auto-oc` faria.
+- Valores fora dos passos do ajuste (25 MHz no core, 250 MHz na memória) partem do passo abaixo.
+  Um `-cclock` negativo parte de +0.
+- Se uma placa passa do limite de temperatura com a ventoinha no limite, o lock do core desce
+  abaixo do seu até ela esfriar, e o log avisa. Se nenhum ajuste se sustenta, a placa volta aos
+  clocks que você definiu.
+- O resultado é guardado por placa, como o do `-auto-oc`: o próximo início o usa na hora, e
+  `-retune`, `-max-fan` e `-max-pl` funcionam com ele. Trocar de `-auto-oc` para `-offset-tuning`
+  ajusta a placa de novo.
+- Com `-auto-oc` também, o `-offset-tuning` é ignorado. `-boost` exige `-auto-oc`.
+- O overclock manual do painel não muda essas placas enquanto o miner roda; pare o miner para
+  mudar os clocks delas.
 
 - Todas as placas são ajustadas ao mesmo tempo; a rig inteira leva uns 30 a 45 minutos. O
   hashrate varia enquanto isso; a TUI mostra `AUTO OC eco · tuning 4 of 4` (placas ainda em

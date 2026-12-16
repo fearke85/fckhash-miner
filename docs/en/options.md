@@ -137,8 +137,9 @@ coins mine with the clocks the card has.
 | `-auto-oc` | The miner finds each card's core clock, undervolt, memory and fan, and keeps them |
 | `-eco` | With `-auto-oc`, the default: the best hashrate per watt, cards at 70 °C at most |
 | `-boost` | With `-auto-oc`: more hashrate while the extra power still pays, cards at 75 °C at most |
-| `-retune` | With `-auto-oc`: tune every card again. `-retune 1,3` tunes cards 1 and 3 only |
-| `-max-fan` | With `-auto-oc`: the most fan the miner may set, in percent. Default 100. `-max-fan 80,*,100` per card |
+| `-offset-tuning` | Without `-auto-oc`: the miner tunes each card's core and memory offsets from the `-cclock` and `-mclock` you set, and keeps them. See below |
+| `-retune` | With `-auto-oc` or `-offset-tuning`: tune every card again. `-retune 1,3` tunes cards 1 and 3 only |
+| `-max-fan` | With `-auto-oc` or `-offset-tuning`: the most fan the miner may set, in percent. Default 100. `-max-fan 80,*,100` per card |
 
 ```
 -auto-oc              eco on every card
@@ -146,6 +147,31 @@ coins mine with the clocks the card has.
 -auto-oc -retune 2    eco, and tune card 2 again
 -auto-oc -max-fan 80  eco, and never run the fan above 80%
 ```
+
+### Tune only the offsets: `-offset-tuning`
+
+For rigs where you set the clocks yourself. Add `-offset-tuning` (without `-auto-oc`) and each
+card starts from the `-cclock` and `-mclock` you gave; the miner looks for the core and memory
+offsets with the best hashrate per watt, cards at 70 °C at most, and keeps the result.
+
+```
+-lock-cclock 2200 -cclock 600 -fan 85 -offset-tuning
+```
+
+- Your `-lock-cclock`, `-lock-mclock`, `-pl` and `-fan` are not changed. A card with no
+  `-lock-cclock` is held at the same safe start clock `-auto-oc` starts from, and a card with no
+  `-cclock` or `-mclock` starts as `-auto-oc` would.
+- Values off the tuning steps (25 MHz core, 250 MHz memory) start at the step below. A negative
+  `-cclock` starts at +0.
+- If a card runs over its temperature limit with the fan at its limit, its core lock goes under
+  yours until it cools down, and the log says so. If no setting holds, the card goes back to
+  the clocks you set.
+- The result is saved per card like `-auto-oc`'s: the next start uses it at once, and `-retune`,
+  `-max-fan` and `-max-pl` work with it. Changing from `-auto-oc` to `-offset-tuning` tunes the
+  card again.
+- With `-auto-oc` too, `-offset-tuning` is ignored. `-boost` needs `-auto-oc`.
+- The panel's manual overclock cannot change these cards while the miner runs; stop the miner
+  to change their clocks.
 
 - Every card is tuned at the same time; the whole rig takes about 30 to 45 minutes. The
   hashrate moves while it runs; the TUI shows `AUTO OC eco · tuning 4 of 4` (cards still

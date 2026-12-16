@@ -7,6 +7,35 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.4.5 (2026-12-15)
+
+- **New `-offset-tuning`: the miner tunes the core and memory offsets from the clocks you set.**
+  Without `-auto-oc`, add `-offset-tuning` and each card starts from its `-cclock` and `-mclock`;
+  the miner then looks for the offsets with the best hashrate per watt, cards at 70 °C at most.
+  Your `-lock-cclock`, `-lock-mclock`, `-pl` and `-fan` stay as you set them, and a card with no
+  `-lock-cclock` is held at a safe start clock. The result is saved per card, so the next start
+  uses it at once; `-retune` and `-max-fan` work with it. On an RTX 5070 Ti mining Keryx with the
+  core locked at 2200 MHz, core +900 and memory +500 gave 5% more hashrate per watt than offset 0,
+  at the same hashrate. With `-auto-oc` the flag is ignored. While it runs, the panel's manual
+  overclock cannot change these cards.
+- **Keryx, on our pool:** the changes of 1.4.3 and 1.4.4 reach every rig with this version: the rig
+  passes the pool server's check, a large share no longer delays the next share or job, and a
+  connection that closes early is retried with a growing pause.
+
+## 1.4.4 (2026-12-10)
+
+- **Keryx: on our pool, a large share no longer delays the next share or the next job.** When the pool offers a second link, the rig moves the session onto it. If that link does not come up, the rig stays on the connection it already opened and keeps mining. Other pools are unchanged. The dev-fee window stays on the original connection.
+
+## 1.4.3 (2026-12-09)
+
+- **Keryx: rigs connect to the new pool server and start mining.** The server checks a rig before
+  sending it work; the miner passes that check and starts mining. Other pools keep working as
+  before.
+- **Keryx: a pool that closes the connection just after the rig connects is retried with a growing
+  pause.** The first retries wait 2 s, 4 s, 8 s and so on, up to 60 s; a connection that mined for
+  10 s or more resets the wait to 2 s.
+- **The pool panel now shows the miner's own name and version.**
+
 ## 1.4.2 (2026-12-08)
 
 - **Pools on an encrypted port work again.** FCKHash 1.4.0 and 1.4.1 stopped within seconds of
