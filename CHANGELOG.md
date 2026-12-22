@@ -7,6 +7,23 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.5.0 (2026-12-22)
+
+- **New coin: Tenrai (TRAI), algorithm `tenrai`.** Pool mining on Suprnova, or solo on your own Tenrai
+  node, on NVIDIA Turing or newer cards with 4 GB of memory or more. Start it with `-coin tenrai`,
+  with `start-tenrai.sh` or `start-tenrai.bat`, or from the panel; the settings are in
+  [coins/tenrai](coins/tenrai/README.md). The dev fee is 1%.
+- **Tenrai, measured on the pool:** an RTX 5070 Ti at a 2400 MHz core lock and core +600 ran 30 minutes at
+  6.16 MH/s and 184 W, with 141 shares accepted and none rejected. A rig with two RTX 3060, one RTX 3070,
+  two RTX 3080 and two RTX 5070 Ti runs at 30.0 MH/s and 1154 W with `-offset-tuning`: about 2.5 MH/s on
+  each RTX 3060, 3.2 on the RTX 3070, 5.0 on each RTX 3080 and 5.9 on each RTX 5070 Ti.
+- **Tenrai, not measured yet:** RTX 20 and RTX 40 cards, and solo on the main network (solo was
+  checked on a development network). Tell us on Discord how yours does.
+- **Tenrai and the core offset:** on an RTX 3060 locked at 1350 MHz, core +300 cost 14% of the hashrate against
+  offset 0. The RTX 3070 and 3080 did not change. `-offset-tuning` finds this by itself.
+- **Encrypted pool ports (`stratum+ssl://`) now also work on pools that accept only post-quantum key
+  exchange**, for every coin. Nothing to change in your settings.
+
 ## 1.4.5 (2026-12-15)
 
 - **New `-offset-tuning`: the miner tunes the core and memory offsets from the clocks you set.**

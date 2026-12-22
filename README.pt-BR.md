@@ -6,7 +6,7 @@ Antes chamado fear-miner: o mesmo miner, as mesmas configurações. A FCKHash 1.
 
 Miner multi-algoritmo para GPUs NVIDIA. Pacotes para HiveOS, Linux e Windows.
 
-[![release](https://img.shields.io/badge/release-1.4.5-2b7bd6)](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.5)
+[![release](https://img.shields.io/badge/release-1.5.0-2b7bd6)](https://github.com/fearke85/fckhash-miner/releases/tag/v1.5.0)
 ![HiveOS](https://img.shields.io/badge/HiveOS-jammy-3a9a3a)
 ![Linux](https://img.shields.io/badge/Linux-glibc%202.35%2B-3a9a3a)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-3a9a3a)
@@ -24,22 +24,23 @@ as opções próprias.
 | Proxima | `proxima` | NVIDIA Turing ou mais nova (sozinha ou em dual com Keryx) | [coins/proxima](coins/proxima/README.pt-BR.md) |
 | NEB | `neb` | NVIDIA Turing ou mais nova | [coins/neb](coins/neb/README.pt-BR.md) |
 | Numen | `numen` | NVIDIA Turing ou mais nova | [coins/numen](coins/numen/README.pt-BR.md) |
+| Tenrai | `tenrai` | NVIDIA Turing ou mais nova, 4 GB ou mais | [coins/tenrai](coins/tenrai/README.pt-BR.md) |
 
 > [!WARNING]
 > **Keryx:** o hard fork H16 ativa em 07/11/2026. A partir daí, versões anteriores à 1.6.0 são inválidas.
 > Veja [coins/keryx](coins/keryx/README.pt-BR.md).
 
-## Download: 1.4.5 (2026-12-16)
+## Download: 1.5.0 (2026-12-22)
 
 Um pacote por plataforma. Ele minera todas as moedas da tabela acima.
 
 | Plataforma | Arquivo | Guia de instalação |
 | --- | --- | --- |
-| HiveOS | [fckhash-1.4.5.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.4.5/fckhash-1.4.5.tar.gz) | [docs/pt-BR/hiveos.md](docs/pt-BR/hiveos.md) |
-| Linux | [fckhash-linux-1.4.5.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.4.5/fckhash-linux-1.4.5.tar.gz) | [docs/pt-BR/linux.md](docs/pt-BR/linux.md) |
-| Windows | [fckhash-windows-1.4.5.zip](https://github.com/fearke85/fckhash-miner/releases/download/v1.4.5/fckhash-windows-1.4.5.zip) | [docs/pt-BR/windows.md](docs/pt-BR/windows.md) |
+| HiveOS | [fckhash-1.5.0.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.5.0/fckhash-1.5.0.tar.gz) | [docs/pt-BR/hiveos.md](docs/pt-BR/hiveos.md) |
+| Linux | [fckhash-linux-1.5.0.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.5.0/fckhash-linux-1.5.0.tar.gz) | [docs/pt-BR/linux.md](docs/pt-BR/linux.md) |
+| Windows | [fckhash-windows-1.5.0.zip](https://github.com/fearke85/fckhash-miner/releases/download/v1.5.0/fckhash-windows-1.5.0.zip) | [docs/pt-BR/windows.md](docs/pt-BR/windows.md) |
 
-O que mudou: [notas da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.4.5) ·
+O que mudou: [notas da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.5.0) ·
 [CHANGELOG](CHANGELOG.md) (em inglês). Os checksums estão na página da release.
 
 ## Como começar
