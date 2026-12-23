@@ -14,6 +14,8 @@ Como minerar Keryx com o FCKHash. Algoritmo: `keryxhash`.
 - NVIDIA Turing ou mais nova (RTX 20xx, 30xx, 40xx, 50xx) com 8 GB ou mais.
 - NVIDIA CMP 170HX, inclusive as desbloqueadas para 64 GB, que mineram o tier 4. Medido: ~3,2 MH/s
   por placa com power limit de 200 W.
+- NVIDIA H100, H200 e B200. Medido em bancada: cerca de 5,5 MH/s numa H100 NVL no tier 0 e no limite
+  de 400 W dela. H200 e B200 ainda não foram testadas.
 - Placas com 6 GB ou menos não são suportadas.
 - Pascal (GTX 10xx, P104/P106) e anteriores não são suportadas.
 
@@ -45,7 +47,7 @@ Instale o pacote pelo guia da sua plataforma e use estes valores.
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.5.0/fckhash-1.5.0.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.5.1/fckhash-1.5.1.tar.gz` |
 | Hash algorithm | `keryxhash` |
 | Wallet and worker template | Pool: `%WAL%.%WORKER_NAME%`. Solo: `%WAL%` |
 | Pool URL | Pool: `stratum+tcp://krx.suprnova.cc:4404`, ou `stratum+ssl://krx.cryo-pool.com:5555`. Solo: `grpc://IP:PORTA` do seu node |

@@ -7,6 +7,18 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.5.1 (2026-12-23)
+
+- **Tenrai: support for NVIDIA H100, H200 and B200 cards.** 1.5.0 could not start it there. On a test bench,
+  an H100 NVL at its 400 W limit makes about 13.4 MH/s.
+- **Keryx on an H100: about 12% more hashrate** than 1.5.0 at the same 400 W, from 4.9 to 5.5 MH/s on an
+  H100 NVL at tier 0, on a test bench. H200 and B200 cards get the same change.
+- **Keryx on RTX 50 cards: about 0.4% more hashrate** at the same energy per hash, measured on an
+  RTX 5070 Ti.
+- **Not tested yet:** 1.5.1 has not run on an H200 or a B200, and on an H100 it has not mined on a pool or above
+  Keryx tier 0. Tell us on Discord how yours does.
+- On RTX 20, 30 and 40 cards and the CMP 170HX the hashrate does not change.
+
 ## 1.5.0 (2026-12-22)
 
 - **New coin: Tenrai (TRAI), algorithm `tenrai`.** Pool mining on Suprnova, or solo on your own Tenrai

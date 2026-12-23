@@ -11,6 +11,8 @@ O minerador mostra a velocidade em **MH/s**.
 
 - NVIDIA Turing ou mais nova (RTX 20xx, 30xx, 40xx, 50xx) com **4 GB de memória ou mais**: o
   trabalho mantém uma tabela de 2 GiB na memória da placa e precisa de uns 2,6 GiB livres.
+- NVIDIA H100, H200 e B200, a partir da 1.5.1. Medido em bancada: cerca de 13,4 MH/s numa H100 NVL
+  no limite de 400 W dela. H200 e B200 ainda não foram testadas.
 - Pascal (GTX 10xx) e anteriores não são suportadas.
 - Uma tabela nova é construída no início e de novo a cada cerca de 29 horas; cada placa leva
   alguns segundos e a mineração segue logo depois.
@@ -38,7 +40,7 @@ Instale o pacote com o guia da sua plataforma e configure pelo [Painel Web](../.
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.5.0/fckhash-1.5.0.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.5.1/fckhash-1.5.1.tar.gz` |
 | Hash algorithm | `tenrai` (ou ponha `-coin tenrai` em Extra config arguments) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `stratum+tcp://trai.suprnova.cc:8684` |

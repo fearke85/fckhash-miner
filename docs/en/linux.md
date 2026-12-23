@@ -15,8 +15,8 @@ your coin are on its page: [Keryx](../../coins/keryx/README.md#start-keryxsh-lin
 ## Install
 
 ```
-wget https://github.com/fearke85/fckhash-miner/releases/download/v1.5.0/fckhash-linux-1.5.0.tar.gz
-tar -xzf fckhash-linux-1.5.0.tar.gz
+wget https://github.com/fearke85/fckhash-miner/releases/download/v1.5.1/fckhash-linux-1.5.1.tar.gz
+tar -xzf fckhash-linux-1.5.1.tar.gz
 cd fckhash
 nano start-keryx.sh        # Vela: start-vela.sh
 ```
