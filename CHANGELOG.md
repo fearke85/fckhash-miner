@@ -7,6 +7,19 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.6.2 (2026-12-26)
+
+- **Keryx starts by itself at the First Contact hard fork (H19).** Installed before the fork, 1.6.0 and 1.6.1
+  mine at once and the pool rejects their shares. 1.6.2 downloads its models, waits for DAA 189,350,000, about
+  14:10 UTC on 2026-12-26, and starts mining on its own. The log and the panel show the time left.
+- **Mining on 1.6.0 or 1.6.1 now, with rejected shares?** Install 1.6.2.
+- **Still on 1.5.1?** It mines until the fork. To lose no time, install 1.6.2 close to the fork: while it waits,
+  the cards make 0 H/s on Keryx. On HiveOS, turn off a watchdog that restarts the rig on low hashrate until then.
+- **Solo rigs:** switch at the fork, not earlier. 1.6.2 does not answer the AI requests of before the fork, and a
+  request left without an answer can cost a strike.
+- **An update installed before the fork stays installed.** After ten rejected shares and none accepted, 1.6.0
+  and 1.6.1 put the previous version back and were not offered again.
+
 ## 1.6.1 (2026-12-26)
 
 - **Keryx solo is back.** 1.6.0 mined Keryx on pools only. Solo needs **keryx-node 1.7.0** or newer; your
