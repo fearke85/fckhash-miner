@@ -7,6 +7,17 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.6.3 (2026-12-26)
+
+- **Keryx on your own FCKHASH STRATUM works after First Contact.** 1.6.2 connects to the new stratum but never
+  starts mining. Update the stratum to its beta.4 and every rig to 1.6.3 together.
+- **After a pool refuses a share because an AI answer is missing (error 26)**, the rig keeps its
+  normal network use. Before, it used more until it was restarted.
+- **Windows: pressing Install a second time without closing the miner** puts the new version in place. This
+  counts from 1.6.3 on. Updating from 1.6.2, if the same version comes back: close FCKHash, open it again and
+  press Install once more.
+- **Mining on another pool with no problems?** You can stay on 1.6.2: hashrate and tiers are the same.
+
 ## 1.6.2 (2026-12-26)
 
 - **Keryx starts by itself at the First Contact hard fork (H19).** Installed before the fork, 1.6.0 and 1.6.1
