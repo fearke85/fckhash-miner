@@ -18,7 +18,7 @@ is still accepted.
 | --- | --- |
 | `--tier 2` | Force one tier on every mining card. Not needed: the miner picks the highest tier itself |
 | `--tier 2,0,2` | Force one tier per card, in `-device` order |
-| `--headless` | Rig with no monitor: 10 GB cards mine a higher tier. Already on in HiveOS |
+| `--headless` | Rig with no monitor: a card near the edge of a tier mines the higher one. Already on in HiveOS |
 | `--inference-gpu N` | Card number that answers every AI request. `auto` picks one for you |
 | `--escrow-cert HEX` | Solo, first start: the escrow cert from your wallet ([solo mining](solo.md)) |
 | `--anti-strike` | Solo, for a rig left running alone: keeps the node from suspending it. After a strike the rig tests its AI answers, and when the strike's free hour is ending a tier stops mining while it cannot answer (every card of it resting after a crash, the checks of your AI answers cannot be followed, the node away, or a failed test). It mines again when the cause is gone. Costs that tier's hashrate meanwhile. [More](anti-strike.md) |

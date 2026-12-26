@@ -5,14 +5,14 @@
 Como minerar Keryx com o FCKHash. Algoritmo: `keryxhash`.
 
 > [!WARNING]
-> **O hard fork H16** ativa no DAA 147.000.000 (07/11/2026, por volta das 11:00 de Brasília). A
-> partir daí, versões anteriores à 1.6.0 são inválidas: a rede rejeita os shares e blocos delas.
-> Quem minera solo precisa do keryx-node 1.6.7 ou mais novo.
+> **O hard fork First Contact (H19)** ativa no DAA 189.350.000 (26/12/2026, por volta das 11:10 de
+> Brasília). A partir daí é preciso o FCKHash 1.6.0 ou mais novo: a rede rejeita os shares das versões
+> anteriores. A 1.6.0 minera Keryx **só em pool**; o solo volta numa próxima versão.
 
 ## Placas
 
 - NVIDIA Turing ou mais nova (RTX 20xx, 30xx, 40xx, 50xx) com 8 GB ou mais.
-- NVIDIA CMP 170HX, inclusive as desbloqueadas para 64 GB, que mineram o tier 4. Medido: ~3,2 MH/s
+- NVIDIA CMP 170HX, inclusive as desbloqueadas para 64 GB, que mineram o tier 5. Medido: ~3,2 MH/s
   por placa com power limit de 200 W.
 - NVIDIA H100, H200 e B200. Medido em bancada: cerca de 5,5 MH/s numa H100 NVL no tier 0 e no limite
   de 400 W dela. H200 e B200 ainda não foram testadas.
@@ -26,11 +26,19 @@ pedidos de IA desse tier. Não é preciso usar `--tier`.
 
 | Memória da placa | Tier | Disco livre para o modelo |
 | --- | --- | --- |
-| 8-11 GB | 0 | ~6,7 GB |
-| 12 GB | 1 | ~8,5 GB |
-| 16-20 GB | 2 | ~10 GB |
+| 8-11 GB | 0 | ~4,5 GB |
+| 12 GB | 1 | ~10 GB |
+| 16-20 GB | 2 | ~12,5 GB |
 | 24 GB | 3 | ~17 GB |
-| 32 GB ou mais | 4 | ~30 GB |
+| 32 GB | 4 | ~24 GB |
+| 48 GB | 5 | ~60 GB |
+| 80 GB | 6 | ~71 GB |
+| 96 GB | 7 | ~97 GB |
+| 141 GB ou mais | 8 | ~249 GB |
+
+O tier 5 também precisa de cerca de 24 GB de memória livre no computador para responder os pedidos de
+IA, e o tier 8, de cerca de 120 GB. Os modelos de versões anteriores à 1.6.0 que nenhum tier usa mais
+continuam no disco; apague as pastas deles para liberar espaço.
 
 Cada resposta de IA também fica guardada no disco por 12 horas, dezenas de MB por resposta, então
 deixe alguns GB livres além do modelo num rig que responde muitos pedidos.
@@ -47,7 +55,7 @@ Instale o pacote pelo guia da sua plataforma e use estes valores.
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.5.1/fckhash-1.5.1.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.6.0/fckhash-1.6.0.tar.gz` |
 | Hash algorithm | `keryxhash` |
 | Wallet and worker template | Pool: `%WAL%.%WORKER_NAME%`. Solo: `%WAL%` |
 | Pool URL | Pool: `stratum+tcp://krx.suprnova.cc:4404`, ou `stratum+ssl://krx.cryo-pool.com:5555`. Solo: `grpc://IP:PORTA` do seu node |

@@ -18,7 +18,7 @@ antiga ainda é aceito.
 | --- | --- |
 | `--tier 2` | Força um tier em todas as placas que mineram. Não é preciso: o miner escolhe sozinho o maior tier |
 | `--tier 2,0,2` | Força um tier por placa, na ordem do `-device` |
-| `--headless` | Rig sem monitor: placas de 10 GB mineram um tier maior. Já vem ligado no HiveOS |
+| `--headless` | Rig sem monitor: uma placa no limite de um tier minera o maior. Já vem ligado no HiveOS |
 | `--inference-gpu N` | Número da placa que responde todos os pedidos de IA. `auto` escolhe por você |
 | `--escrow-cert HEX` | Solo, primeira execução: o escrow cert da sua carteira ([mineração solo](solo.md)) |
 | `--anti-strike` | Solo, para rig deixada rodando sozinha: evita que o node a suspenda. Depois de um strike a rig testa as respostas de IA, e quando a hora de graça do strike está acabando um tier para de minerar enquanto não consegue responder (todas as placas dele descansando depois de uma queda, as verificações das suas respostas de IA sem conseguir ser acompanhadas, node fora, ou teste que falhou). Volta a minerar quando a causa some. Custa o hashrate desse tier nesse tempo. [Mais](anti-strike.md) |

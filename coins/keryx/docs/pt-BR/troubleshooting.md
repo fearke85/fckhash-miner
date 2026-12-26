@@ -8,9 +8,9 @@ HiveOS, "no CUDA device", risers, crashes por overclock) estão na
 
 ## Shares rejeitados desde 30/10/2026
 
-Versões anteriores à 1.6.0 são inválidas desde o hard fork H16. Instale a
-[versão atual](../../../../README.pt-BR.md). Solo: atualize o seu node para o keryx-node 1.6.7 ou
-mais novo.
+Versões anteriores à 1.6.0 são inválidas desde o hard fork First Contact (H19). Instale a
+[versão atual](../../../../README.pt-BR.md). A 1.6.0 minera Keryx só em
+pool.
 
 ## "no device fits a tier"
 

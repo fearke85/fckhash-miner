@@ -2,11 +2,16 @@
 
 **English** · [Português (Brasil)](../pt-BR/solo.md) · [Back to Keryx](../../README.md)
 
+> [!WARNING]
+> **FCKHash 1.6.0 does not mine Keryx solo.** It stops at the start with `-node`. Since the First Contact
+> hard fork (2026-12-26) earlier versions no longer mine Keryx either, so mine on a pool until solo
+> comes back. Keep your escrow folder: you will need it again.
+
 Solo mining sends blocks to your own Keryx node instead of a pool.
 
 ## What you need
 
-- A synced Keryx node, **keryx-node 1.6.7 or newer** (required since H16), with its gRPC port
+- A synced Keryx node, **keryx-node 1.7.0 or newer** (required since H19), with its gRPC port
   reachable from the rig.
 - Your wallet, to authorise the rig once.
 

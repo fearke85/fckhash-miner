@@ -7,6 +7,26 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.6.0 (2026-12-26)
+
+- **Keryx: required for the First Contact hard fork (H19)**, at DAA 189,350,000, about 14:10 UTC on
+  2026-12-26. From then on earlier versions no longer mine Keryx. Before it, 1.6.0 cannot: the network
+  rejects its shares. Switch when the fork activates.
+- **Keryx pools only for now.** 1.6.0 does not mine Keryx solo and stops at the start with `-node`. Move solo
+  rigs to a pool; solo comes back in a later version.
+- **Nine tiers, five of them with a new model.** The miner downloads what your cards need at the first
+  start: 12.3 GB for a 16 GB card, 16.5 GB for 24 GB, 23.7 GB for 32 GB. The models of the 8 to 12 GB cards
+  do not change. Sizes for every card are in the [Keryx guide](coins/keryx/README.md#which-tier-does-my-card-mine).
+- **If you force a tier with `--tier 5`, `6` or `7`**, raise it by one: 48 GB cards have a tier of their own now,
+  the new tier 5.
+- **AI requests with prompts of up to 64k tokens**, twice as long as before. Tested on RTX 3060, 3070, 3080 and
+  5070 Ti: the slowest full-length answer took 99 seconds, on an RTX 3060, of the 336 the network allows.
+- **Keryx dev fee: 1%**, down from 2%.
+- **Keryx on RTX 30 cards: up to 6% more hashrate** where the core clock is low, measured on an RTX 3080 at
+  900 MHz; about 2% over a rig of five RTX 30 cards. At 1500 MHz it does not change.
+- **Not tested yet:** AI answers on RTX 20 and RTX 40 cards and on tiers 3 to 8. A card that does not pass the
+  start-up check keeps mining without AI requests, and a pool may refuse it. Tell us on Discord how yours does.
+
 ## 1.5.1 (2026-12-23)
 
 - **Tenrai: support for NVIDIA H100, H200 and B200 cards.** 1.5.0 could not start it there. On a test bench,
