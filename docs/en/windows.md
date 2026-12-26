@@ -78,6 +78,9 @@ on **Auto-update**, or press **Install on every rig** from a hub panel): your st
 history and `data` stay untouched, and the miner rolls back automatically if a new version does not
 mine.
 
+If you press **Install** and the same version comes back, close FCKHash, open it again and press
+**Install** once more. This happens when the miner was not closed since the update before.
+
 To update by hand, extract the new zip over the old folder and choose **Skip** when asked to replace
 your edited `start-*.bat`. What the miner keeps is in `data` and stays.
 

@@ -19,6 +19,8 @@ numbers. What changed up to fear-miner 1.6.8 is in the
   request left without an answer can cost a strike.
 - **An update installed before the fork stays installed.** After ten rejected shares and none accepted, 1.6.0
   and 1.6.1 put the previous version back and were not offered again.
+- **Windows, if you press Install and the same version comes back:** close FCKHash, open it again and press
+  Install once more.
 
 ## 1.6.1 (2026-12-26)
 

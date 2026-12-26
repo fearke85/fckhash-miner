@@ -79,6 +79,9 @@ Instale versões novas direto pelo [Painel Web](panel.md) (aperte **Instalar** n
 ajustes, o histórico e a pasta `data` ficam intactos, e o miner volta sozinho para a versão anterior
 se a nova não minerar.
 
+Se você apertar **Instalar** e voltar a mesma versão, feche o FCKHash, abra de novo e aperte
+**Instalar** mais uma vez. Isso acontece quando o miner não foi fechado desde a atualização anterior.
+
 Para atualizar à mão, extraia o zip novo por cima da pasta antiga e escolha **Ignorar** (**Skip**)
 ao perguntar se deseja substituir o seu `start-*.bat`. O que o miner guarda fica em `data` e é
 mantido.
