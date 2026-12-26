@@ -2,11 +2,6 @@
 
 [English](../en/solo.md) · **Português (Brasil)** · [Voltar ao Keryx](../../README.pt-BR.md)
 
-> [!WARNING]
-> **O FCKHash 1.6.0 não minera Keryx solo.** Ele para ao iniciar com `-node`. Desde o hard fork First
-> Contact (26/12/2026) as versões anteriores também não mineram mais Keryx, então minere numa pool até o
-> solo voltar. Guarde a sua pasta de escrow: você vai precisar dela de novo.
-
 Na mineração solo, os blocos vão para o seu próprio node Keryx, em vez de uma pool.
 
 ## O que você precisa

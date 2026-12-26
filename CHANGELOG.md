@@ -7,6 +7,14 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.6.1 (2026-12-26)
+
+- **Keryx solo is back.** 1.6.0 mined Keryx on pools only. Solo needs **keryx-node 1.7.0** or newer; your
+  settings and your escrow folder stay as they were.
+- **Strikes are shown per tier**, as the network counts them since First Contact.
+- **Keryx, as with 1.6.0:** this version is for the First Contact hard fork (H19), at DAA 189,350,000, about
+  14:10 UTC on 2026-12-26. Switch when the fork activates: before it the network rejects its shares and blocks.
+
 ## 1.6.0 (2026-12-26)
 
 - **Keryx: required for the First Contact hard fork (H19)**, at DAA 189,350,000, about 14:10 UTC on

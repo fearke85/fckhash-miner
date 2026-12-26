@@ -9,8 +9,8 @@ CUDA device", risers, crashes from overclock) are in the
 ## Shares are rejected since 2026-10-30
 
 Versions before 1.6.0 are invalid since the First Contact hard fork (H19). Install the
-[current version](../../../../README.md). 1.6.0 mines Keryx on
-pools only.
+[current version](../../../../README.md). Solo needs 1.6.1 and
+keryx-node 1.7.0, or newer.
 
 ## "no device fits a tier"
 

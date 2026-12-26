@@ -40,7 +40,7 @@ Instale o pacote com o guia da sua plataforma e configure pelo [Painel Web](../.
 | Campo | Valor |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.6.0/fckhash-1.6.0.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.6.1/fckhash-1.6.1.tar.gz` |
 | Hash algorithm | `tenrai` (ou ponha `-coin tenrai` em Extra config arguments) |
 | Wallet and worker template | `%WAL%.%WORKER_NAME%` |
 | Pool URL | `stratum+tcp://trai.suprnova.cc:8684` |
