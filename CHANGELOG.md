@@ -7,6 +7,37 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.6.5 (2026-12-30)
+
+- **Keryx: more hashrate or less power on RTX 30 and RTX 50.** Measured on nine cards on a pool against 1.6.4,
+  which mines Keryx like 1.6.3, with the clocks held fixed:
+  - RTX 5070 Ti: same hashrate with 3 to 4% less power.
+  - RTX 3080 at 900 MHz core: 5.6% more hashrate for 1.5% more power.
+  - RTX 3060: 1 to 3% more hashrate at the same power or a little less.
+  - RTX 3070 at 900 MHz core: 5.6% more hashrate at the same power. At higher clocks most of the gain is power.
+  - Other RTX 30 and RTX 50 cards were not measured. RTX 20 and RTX 40 mine as before.
+- **Auto-OC keeps the clocks it found with the version before.** Start once with `-retune` to search again.
+- **New since 1.6.3, first seen in the 1.6.4 test version:**
+  - **A different coin on each card**, each with its own pool, wallet and clocks: `-also` on the start line, or
+    **Control → Coins on other cards** in the panel.
+  - **The panel shows the miner's own screen**, live, in the Overview.
+  - **The panel no longer loses settings:** an old browser tab cannot overwrite newer ones, and settings that fail
+    to start give way to the last ones that mined.
+  - **Clocks you set stay on** when a coin starts mining right away.
+  - **Keryx:** a card that does not answer AI requests no longer wakes up for them, so it uses less power.
+
+## 1.6.4 (2026-12-28)
+
+- **A different coin on each card.** One rig mines several coins at once, each on the cards you pick, with its
+  own pool, wallet and clocks: `-also` on the start line, or **Control → Coins on other cards** in the panel.
+- **The panel shows the miner's own screen**, live, in the Overview. Hide it with a button; the browser remembers.
+- **The panel no longer loses settings.** An old browser tab cannot overwrite newer settings, unsaved edits stay
+  until you apply or discard them, each coin keeps its pool and wallet, and settings that fail to start give way
+  to the last ones that mined.
+- **Clocks you set stay on** when a coin starts mining right away. Before, the core lock could come off at once.
+- **Keryx:** a card that does not answer AI requests no longer wakes up for them, so it stays cooler and uses less
+  power.
+
 ## 1.6.3 (2026-12-26)
 
 - **Keryx on your own FCKHASH STRATUM works after First Contact.** 1.6.2 connects to the new stratum but never

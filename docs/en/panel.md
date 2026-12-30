@@ -57,6 +57,8 @@ selected rig below:
   multiple rigs.
 - **Rigs table & last hour charts:** live status, coin, hashrate, power, hottest temperature, OS and
   network (`LAN` or `Tailscale`) for every rig, plus an individual 1-hour chart per rig.
+- **Miner's screen:** the same screen the miner shows in its terminal, live, for the rig you picked. Press
+  **Hide** to close it; your browser remembers the choice.
 - **Alerts with mute:** active warnings and errors appear at the top with a badge count. An alert you
   already know about can be **Muted** (`Mute`), and unmuted later from the muted list; the muted
   list is saved on the rig so your desktop and phone see the same state.
@@ -110,6 +112,8 @@ hub:
   configure dual mining (`keryxhash` + `proxima`, or on Linux and HiveOS `keryxhash` + `pearl` with the
   path to Fl4shMiner). Each coin remembers the pool and wallet you
   typed for it when switching back and forth.
+- **Coins on other cards:** press **Add a coin**, pick its cards, pool and wallet, and the rig mines
+  several coins at once, each on its own cards. Pearl needs the path to Fl4shMiner.
 - **One Overclock panel with three modes:**
   - **Auto · Eco:** finds the best hashrate per watt on every card (70 °C core limit, memory
     temperature cap on GDDR6X/GDDR7/HBM), with an optional **Max power (%)** cap and per-card

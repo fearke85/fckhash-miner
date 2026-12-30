@@ -5,8 +5,8 @@
 Mining Keryx with FCKHash. Algorithm: `keryxhash`.
 
 > [!WARNING]
-> **The First Contact hard fork (H19)** activates at DAA 189,350,000 (2026-12-26, around 14:10 UTC).
-> From then on you need FCKHash 1.6.0 or newer: the network rejects the shares of earlier versions.
+> **The First Contact hard fork (H19)** is active since 2026-12-26. You need FCKHash 1.6.0 or newer:
+> the network rejects the shares of earlier versions.
 > Solo needs FCKHash 1.6.1 and keryx-node 1.7.0, or newer.
 
 ## Cards
@@ -55,7 +55,7 @@ Install the package with your platform's guide, then use these values.
 | Field | Value |
 | --- | --- |
 | Miner name | `fckhash` |
-| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.6.3/fckhash-1.6.3.tar.gz` |
+| Installation URL | `https://github.com/fearke85/fckhash-miner/releases/download/v1.6.5/fckhash-1.6.5.tar.gz` |
 | Hash algorithm | `keryxhash` |
 | Wallet and worker template | Pool: `%WAL%.%WORKER_NAME%`. Solo: `%WAL%` |
 | Pool URL | Pool: `stratum+tcp://krx.suprnova.cc:4404`, or `stratum+ssl://krx.cryo-pool.com:5555`. Solo: `grpc://IP:PORT` of your node |

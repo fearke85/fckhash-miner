@@ -32,6 +32,7 @@ Paths are one word, with no quotes.
 | --- | --- | --- |
 | `-coin keryxhash` | Coin to mine: `keryxhash`, `vela`, `proxima`, `neb` or `numen`. Same as a positional coin name; when both are set, `-coin` wins | required |
 | `-device 0,2,5` | Mine on these cards only, by the numbers the miner shows | `all` |
+| `-also neb` | Mine another coin on other cards at the same time ([how](#a-different-coin-on-each-card)) | |
 | `-pool host:port` | Pool to mine on: `host:port`, `stratum+tcp://host:port` (plain) or `stratum+ssl://host:port` (encrypted) | set by the launcher |
 | `-node grpc://IP:PORT` | Your node, for solo mining | set by the launcher |
 | `-wallet ADDRESS` | Payout address. `-address` is the same field; the last one wins | set by the launcher |
@@ -219,6 +220,38 @@ The first coin is the one `-coin` names; the second takes the `-dual-*` flags.
 | `-dual-password TOKEN` | The second coin's pool password or token | `x` |
 | `-dual-keep 98` | The share of its hashrate, in percent, the first coin keeps; the second mines the rest of the card. A card where no split keeps it takes the split that adds the most work; `100` keeps the first coin alone | `98` |
 | `-dual-sms 16` | A fixed number of each card's SMs for the second coin, instead of measuring | |
+
+## A different coin on each card
+
+A rig with six cards can mine six coins, each on the cards you choose. `-also COIN` starts the
+settings of another coin: everything after it belongs to that coin, up to the next `-also`.
+
+```
+-coin keryxhash -pool KERYX_POOL -wallet KERYX_ADDRESS -worker rig1
+  -also neb    -device 1   -pool NEB_POOL    -wallet NEB_ADDRESS
+  -also tenrai -device 2,3 -pool TENRAI_POOL -wallet TENRAI_ADDRESS -lock-cclock 2300
+  -also pearl  -device 5   -pool PEARL_POOL  -wallet PEARL_ADDRESS -miner /path/to/fl4shminer
+```
+
+It is one line; it is split here to read. On HiveOS, put the `-also` parts in **Extra config
+arguments** of the flight sheet of the first coin. In the panel, use **Control → Coins on other
+cards**.
+
+- Each `-also` needs its own `-device`, a pool (or `-node`) and a wallet. The first coin mines on the
+  cards left, so it needs no `-device`. A card mines one coin, and each coin appears once.
+- `-cclock`, `-mclock`, `-lock-cclock`, `-lock-mclock`, `-pl`, `-fan`, `-max-pl`, `-max-fan` and the
+  coin's own two-hyphen flags go after the `-also` of their coin. Lists follow that coin's `-device`.
+- `-auto-oc`, `-retune`, `-stats`, `-panel`, `-update` and `-log-file` are for the whole rig, wherever
+  you write them. `-worker` names the rig on every pool.
+- `-dual` works on the first coin's cards only.
+- If a coin cannot start, the others keep mining and it tries again by itself. A card that crashes,
+  or a new pool or wallet saved in the panel, restarts all of them.
+- **Pearl** is mined by [Fl4shMiner](https://github.com/Fl4sh9174/Fl4shMiner/releases) 1.7.0 or newer,
+  installed by you, on Linux, HiveOS and Windows; `-miner` is the full path to its program. It takes its
+  own fee. Set the clocks of its cards in FCKHash, not in Fl4shMiner: they go on once the card mines.
+  Auto OC does not tune these cards. On HiveOS, leave the OC of these cards empty in Hive.
+- HiveOS receives each coin with its own cards and hashrate. Its total is the first coin's, because
+  hashrates of different coins do not add up.
 
 ## Environment variables
 

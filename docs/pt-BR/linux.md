@@ -16,8 +16,8 @@ valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt
 ## Instalar
 
 ```
-wget https://github.com/fearke85/fckhash-miner/releases/download/v1.6.3/fckhash-linux-1.6.3.tar.gz
-tar -xzf fckhash-linux-1.6.3.tar.gz
+wget https://github.com/fearke85/fckhash-miner/releases/download/v1.6.5/fckhash-linux-1.6.5.tar.gz
+tar -xzf fckhash-linux-1.6.5.tar.gz
 cd fckhash
 nano start-keryx.sh        # Vela: start-vela.sh
 ```

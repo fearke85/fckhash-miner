@@ -16,8 +16,8 @@ for your coin are on its page:
 
 ## Install
 
-1. Download `fckhash-windows-1.6.3.zip` from the
-   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.3).
+1. Download `fckhash-windows-1.6.5.zip` from the
+   [release page](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.5).
 2. Extract it to a folder of its own, for example `C:\fckhash`.
 3. Right-click `start-keryx.bat` (Vela: `start-vela.bat`), choose **Edit** (or open it in Notepad).
 
@@ -60,7 +60,8 @@ pool values. A card that shares keeps the clocks and the fan you set with `-lock
 `-cclock` and `-fan`; auto OC leaves it alone. `-dual-keep 100` keeps a card on Keryx alone.
 
 Pearl beside Keryx through Fl4shMiner (`-dual-miner`) runs on Linux and HiveOS only: Windows
-does not let two programs run on one card at the same time.
+does not let two programs run on one card at the same time. On a card of its own, Pearl does run on
+Windows: [a different coin on each card](options.md#a-different-coin-on-each-card).
 
 ## WSL
 

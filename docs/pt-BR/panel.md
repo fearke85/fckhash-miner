@@ -59,6 +59,8 @@ selecionada logo abaixo:
 - **Tabela de rigs e gráficos da última hora:** estado ao vivo, moeda, hashrate, consumo,
   temperatura mais alta, sistema operacional e rede (`LAN` ou `Tailscale`) de cada rig, além do
   gráfico individual da última hora de cada máquina.
+- **Tela do minerador:** a mesma tela que o minerador mostra no terminal, ao vivo, da rig escolhida.
+  Aperte **Esconder** para fechar; o navegador lembra da escolha.
 - **Alertas com silenciamento (`Silenciar`):** avisos e problemas ativos aparecem no topo com
   contador. Um alerta que você já conhece pode ser **Silenciado** e reativado depois na lista de
   silenciados; a lista fica salva na rig, então o computador e o celular veem exatamente o mesmo
@@ -114,6 +116,8 @@ remotamente pelo Hub:
   moeda e configure a mineração dupla (`keryxhash` + `proxima`, ou no Linux e no HiveOS `keryxhash` + `pearl` com o
   caminho do Fl4shMiner). Cada moeda lembra a pool e a
   carteira que você digitou para ela ao alternar entre moedas.
+- **Moedas em outras placas:** clique em **Adicionar moeda**, escolha as placas, a pool e a carteira, e a rig
+  minera várias moedas ao mesmo tempo, cada uma nas placas dela. A Pearl precisa do caminho do Fl4shMiner.
 - **Um único painel de Overclock com três modos:**
   - **Auto · Eco:** encontra o melhor hashrate por watt em cada placa (limite de 70 °C no core e
     limite próprio na memória GDDR6X/GDDR7/HBM), com limite opcional de **Potência máxima (%)** e

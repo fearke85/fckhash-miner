@@ -16,8 +16,8 @@ valores da sua moeda estão na página dela: [Keryx](../../coins/keryx/README.pt
 
 ## Instalar
 
-1. Baixe o `fckhash-windows-1.6.3.zip` na
-   [página da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.3).
+1. Baixe o `fckhash-windows-1.6.5.zip` na
+   [página da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.5).
 2. Extraia numa pasta só dele, por exemplo `C:\fckhash`.
 3. Clique com o botão direito no `start-keryx.bat` (Vela: `start-vela.bat`) e escolha **Editar** (ou abra no Bloco de Notas).
 
@@ -61,7 +61,8 @@ tem os valores da pool. Uma placa que divide fica com os clocks e a ventoinha qu
 o Keryx.
 
 A Pearl junto com o Keryx pelo Fl4shMiner (`-dual-miner`) roda só no Linux e no HiveOS: o Windows
-não deixa dois programas rodarem na mesma placa ao mesmo tempo.
+não deixa dois programas rodarem na mesma placa ao mesmo tempo. Numa placa só dela, a Pearl roda no
+Windows: [uma moeda diferente em cada placa](options.md#uma-moeda-diferente-em-cada-placa).
 
 ## WSL
 

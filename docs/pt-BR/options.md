@@ -32,6 +32,7 @@ Caminhos são uma palavra só, sem aspas.
 | --- | --- | --- |
 | `-coin keryxhash` | Moeda a minerar: `keryxhash`, `vela`, `proxima`, `neb` ou `numen`. Igual ao positional; os dois juntos, vale `-coin` | obrigatório |
 | `-device 0,2,5` | Minera só nessas placas, pelos números que o miner mostra | `all` |
+| `-also neb` | Minera outra moeda em outras placas ao mesmo tempo ([como](#uma-moeda-diferente-em-cada-placa)) | |
 | `-pool host:porta` | Pool onde minerar: `host:porta`, `stratum+tcp://host:porta` (simples) ou `stratum+ssl://host:porta` (criptografado) | definido pelo lançador |
 | `-node grpc://IP:PORTA` | Seu node, para minerar solo | definido pelo lançador |
 | `-wallet ENDERECO` | Endereço de pagamento. `-address` é o mesmo campo; vale o último | definido pelo lançador |
@@ -223,6 +224,39 @@ A primeira moeda é a que o `-coin` indica; a segunda usa as flags `-dual-*`.
 | `-dual-password TOKEN` | A senha ou o token da segunda moeda na pool | `x` |
 | `-dual-keep 98` | A parte da hashrate, em porcento, que a primeira moeda mantém; a segunda minera o resto da placa. Numa placa em que nenhuma divisão a mantém, a segunda fica com a divisão que mais soma trabalho; `100` deixa a placa com a primeira | `98` |
 | `-dual-sms 16` | Um número fixo de SMs de cada placa para a segunda moeda, em vez de medir | |
+
+## Uma moeda diferente em cada placa
+
+Uma rig com seis placas pode minerar seis moedas, cada uma nas placas que você escolher. `-also MOEDA`
+começa a configuração de outra moeda: tudo o que vem depois é dela, até o próximo `-also`.
+
+```
+-coin keryxhash -pool POOL_KERYX -wallet ENDERECO_KERYX -worker rig1
+  -also neb    -device 1   -pool POOL_NEB    -wallet ENDERECO_NEB
+  -also tenrai -device 2,3 -pool POOL_TENRAI -wallet ENDERECO_TENRAI -lock-cclock 2300
+  -also pearl  -device 5   -pool POOL_PEARL  -wallet ENDERECO_PEARL -miner /caminho/fl4shminer
+```
+
+É uma linha só; está quebrada aqui para facilitar a leitura. No HiveOS, coloque as partes com `-also`
+em **Extra config arguments** do flight sheet da primeira moeda. No painel, use **Controle → Moedas em
+outras placas**.
+
+- Cada `-also` precisa do próprio `-device`, de uma pool (ou `-node`) e de uma carteira. A primeira moeda
+  minera nas placas que sobram, então dispensa o `-device`. Uma placa minera uma moeda, e cada moeda
+  aparece uma vez.
+- `-cclock`, `-mclock`, `-lock-cclock`, `-lock-mclock`, `-pl`, `-fan`, `-max-pl`, `-max-fan` e as flags de
+  dois hífens da moeda vão depois do `-also` dela. As listas seguem o `-device` daquela moeda.
+- `-auto-oc`, `-retune`, `-stats`, `-panel`, `-update` e `-log-file` valem para a rig inteira, em qualquer
+  posição. `-worker` dá o nome da rig em todas as pools.
+- `-dual` funciona só nas placas da primeira moeda.
+- Se uma moeda não consegue iniciar, as outras continuam e ela tenta de novo sozinha. Uma placa que trava,
+  ou uma pool ou carteira nova salva no painel, reinicia todas.
+- A **Pearl** é minerada pelo [Fl4shMiner](https://github.com/Fl4sh9174/Fl4shMiner/releases) 1.7.0 ou mais
+  novo, instalado por você, no Linux, no HiveOS e no Windows; `-miner` é o caminho completo do programa. Ele
+  cobra a própria taxa. Configure os clocks dessas placas no FCKHash, não no Fl4shMiner: eles entram quando a
+  placa já está minerando. O auto OC não ajusta essas placas. No HiveOS, deixe o OC delas vazio no Hive.
+- O HiveOS recebe cada moeda com as placas e o hashrate dela. O total é o da primeira moeda, porque
+  hashrates de moedas diferentes não se somam.
 
 ## Variáveis de ambiente
 
