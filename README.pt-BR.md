@@ -6,7 +6,7 @@ Antes chamado fear-miner: o mesmo miner, as mesmas configurações. A FCKHash 1.
 
 Miner multi-algoritmo para GPUs NVIDIA. Pacotes para HiveOS, Linux e Windows.
 
-[![release](https://img.shields.io/badge/release-1.6.5-2b7bd6)](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.5)
+[![release](https://img.shields.io/badge/release-1.6.6-2b7bd6)](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.6)
 ![HiveOS](https://img.shields.io/badge/HiveOS-jammy-3a9a3a)
 ![Linux](https://img.shields.io/badge/Linux-glibc%202.35%2B-3a9a3a)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-3a9a3a)
@@ -30,17 +30,17 @@ as opções próprias.
 > **Keryx:** o hard fork First Contact (H19) está ativo desde 26/12/2026. Versões anteriores à 1.6.0 são inválidas.
 > Veja [coins/keryx](coins/keryx/README.pt-BR.md).
 
-## Download: 1.6.5 (2026-12-30)
+## Download: 1.6.6 (2026-12-31)
 
 Um pacote por plataforma. Ele minera todas as moedas da tabela acima.
 
 | Plataforma | Arquivo | Guia de instalação |
 | --- | --- | --- |
-| HiveOS | [fckhash-1.6.5.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.6.5/fckhash-1.6.5.tar.gz) | [docs/pt-BR/hiveos.md](docs/pt-BR/hiveos.md) |
-| Linux | [fckhash-linux-1.6.5.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.6.5/fckhash-linux-1.6.5.tar.gz) | [docs/pt-BR/linux.md](docs/pt-BR/linux.md) |
-| Windows | [fckhash-windows-1.6.5.zip](https://github.com/fearke85/fckhash-miner/releases/download/v1.6.5/fckhash-windows-1.6.5.zip) | [docs/pt-BR/windows.md](docs/pt-BR/windows.md) |
+| HiveOS | [fckhash-1.6.6.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.6.6/fckhash-1.6.6.tar.gz) | [docs/pt-BR/hiveos.md](docs/pt-BR/hiveos.md) |
+| Linux | [fckhash-linux-1.6.6.tar.gz](https://github.com/fearke85/fckhash-miner/releases/download/v1.6.6/fckhash-linux-1.6.6.tar.gz) | [docs/pt-BR/linux.md](docs/pt-BR/linux.md) |
+| Windows | [fckhash-windows-1.6.6.zip](https://github.com/fearke85/fckhash-miner/releases/download/v1.6.6/fckhash-windows-1.6.6.zip) | [docs/pt-BR/windows.md](docs/pt-BR/windows.md) |
 
-O que mudou: [notas da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.5) ·
+O que mudou: [notas da release](https://github.com/fearke85/fckhash-miner/releases/tag/v1.6.6) ·
 [CHANGELOG](CHANGELOG.md) (em inglês). Os checksums estão na página da release.
 
 ## Como começar

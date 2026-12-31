@@ -7,6 +7,18 @@ FCKHash 1.0.0 follows fear-miner 1.6.8: the same miner under a new name, with it
 numbers. What changed up to fear-miner 1.6.8 is in the
 [fear-miner changelog](https://github.com/fearke85/fear-miner/blob/main/CHANGELOG.md).
 
+## 1.6.6 (2026-12-31)
+
+- **Keryx: RTX 30 cards mine the same or a little more.** On a pool against 1.6.5, at the same clocks: an RTX 3060 on
+  Windows read 0 to 4% more over two runs; on a HiveOS rig with clocks already tuned, two RTX 3060, an RTX 3070 and two
+  RTX 3080 stayed within 0.4%.
+- **Windows, Keryx: much less CPU.** Mining used to keep one CPU core busy per card. Now it takes about 4 to 8% of a
+  core on an RTX 3060 and an RTX 5070 Ti. The RTX 5070 Ti may lose up to 0.3% hashrate for it: start with
+  `FCKHASH_SYNC=cushion` to get the old behaviour back.
+- **Keryx: a found share is prepared 2 to 3 times faster**, so it reaches the pool a few milliseconds sooner. Hashrate
+  does not change.
+- **Auto-OC keeps the clocks it found with the version before.** Start once with `-retune` to search again.
+
 ## 1.6.5 (2026-12-30)
 
 - **Keryx: more hashrate or less power on RTX 30 and RTX 50.** Measured on nine cards on a pool against 1.6.4,

@@ -263,7 +263,7 @@ outras placas**.
 | Variável | O que faz |
 | --- | --- |
 | `FCKHASH_DATA_DIR` | Pasta de tudo o que o miner guarda (modelos, escrow, configurações, o log). Padrão `data` ao lado do miner; `/var/lib/fckhash` no HiveOS |
-| `FCKHASH_SYNC=block` | Keryx: menos uso de CPU em rigs com muitas GPUs e poucos núcleos, com cerca de 0,1% a menos de hashrate |
+| `FCKHASH_SYNC=block` | Keryx no Linux e no HiveOS: menos uso de CPU em rigs com muitas GPUs e poucos núcleos, com cerca de 0,1% a menos de hashrate. No Windows, deixe `FCKHASH_SYNC` sem definir: o miner já usa pouca CPU, e `block` ocupa até um núcleo inteiro por GPU |
 | `FCKHASH_SYNC=spin` | Keryx: um núcleo inteiro de CPU por GPU. O Vela não lê `FCKHASH_SYNC` |
 
 ## Exemplos
